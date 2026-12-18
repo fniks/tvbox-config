@@ -30,7 +30,6 @@
   "liveSources": [
     { "name": "范明明·ipv6", "type": 0, "url": "https://live.fanmingming.com/tv/m3u/ipv6.m3u" },
     { "name": "老G·综合", "type": 0, "url": "https://tv.iill.top/m3u/Live" },
-    { "name": "老G·体育", "type": 0, "url": "https://tv.iill.top/m3u/Sport" },
     { "name": "iptv-org·中国", "type": 0, "url": "https://iptv-org.github.io/iptv/countries/cn.m3u" },
     { "name": "qist·电视直播", "type": 0, "url": "https://raw.githubusercontent.com/qist/tvbox/master/list.txt" },
     { "name": "虎牙一起看", "type": 0, "url": "https://sub.ottiptv.cc/huyayqk.m3u" },

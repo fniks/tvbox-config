@@ -62,6 +62,9 @@ async function fetchConfig(entry) {
 
 const DROP_LIVE_HOSTS = ['agit.ai', 'home.jundie.top', '127.0.0.1', 'ghp.ci'];
 const DROP_LIVE_URLS = ['我不是.肥猫.live/TV/tvzb.txt', 'lystv/short'];
+const DROP_SITE_NAME = /(少儿|儿童|启蒙|听书|评书|相声|教育|体育|看球|球迷|Jrs|篮球|足球|广播|电台|FM)/i;
+const DROP_LIVE_NAME = /(体育|电台|广播|少儿|教育)/;
+
 // 上游 jar 地址已 404 的站点回退到全局 jar，避免客户端拉包卡死
 const DROP_SITE_JAR_HOSTS = ['home.jundie.top'];
 
@@ -87,6 +90,7 @@ for (const entry of UPSTREAMS.jsonSources) {
 
   for (const s of json.sites ?? []) {
     if (!s.key || out.siteKeys.has(s.key)) continue;
+    if (DROP_SITE_NAME.test(s.name || '')) continue;
     out.siteKeys.add(s.key);
     s.api = absolutize(s.api, base);
     s.jar = absolutize(s.jar, base);
@@ -104,6 +108,7 @@ for (const entry of UPSTREAMS.jsonSources) {
 
   for (const l of json.lives ?? []) {
     if (!l.url) continue; // 跳过内嵌频道，保持主文件精简
+    if (DROP_LIVE_NAME.test(l.name || '')) continue;
     const u = normalizeLive(absolutize(l.url, base));
     if (DROP_LIVE_HOSTS.some(h => u.includes(h))) continue;
     if (DROP_LIVE_URLS.some(h => u.includes(h))) continue;
@@ -123,6 +128,7 @@ for (const entry of UPSTREAMS.jsonSources) {
 
 const EPG = 'https://epg.112114.xyz/?ch={name}&date={date}';
 for (const l of UPSTREAMS.liveSources) {
+  if (DROP_LIVE_NAME.test(l.name || '')) continue;
   if (!out.lives.has(l.url.replace(/^https?:\/\//, ''))) out.lives.set(l.url.replace(/^https?:\/\//, ''), l);
 }
 
