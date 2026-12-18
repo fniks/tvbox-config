@@ -61,6 +61,12 @@ async function fetchConfig(entry) {
 }
 
 const DROP_LIVE_HOSTS = ['agit.ai', 'home.jundie.top', '127.0.0.1', 'ghp.ci'];
+const DROP_LIVE_URLS = ['我不是.肥猫.live/TV/tvzb.txt', 'lystv/short'];
+
+// moeyy 镜像已不可靠，统一还原为 raw 直连
+function normalizeLive(u) {
+  return u.replace(/^https?:\/\/github\.moeyy\.xyz\//, '');
+}
 
 const out = {
   spider: '',
@@ -87,8 +93,9 @@ for (const entry of UPSTREAMS.jsonSources) {
 
   for (const l of json.lives ?? []) {
     if (!l.url) continue; // 跳过内嵌频道，保持主文件精简
-    const u = absolutize(l.url, base);
+    const u = normalizeLive(absolutize(l.url, base));
     if (DROP_LIVE_HOSTS.some(h => u.includes(h))) continue;
+    if (DROP_LIVE_URLS.some(h => u.includes(h))) continue;
     const key = u.replace(/^https?:\/\//, '');
     if (!out.lives.has(key)) out.lives.set(key, { name: (l.name || '直播').slice(0, 20), type: 0, url: u });
   }

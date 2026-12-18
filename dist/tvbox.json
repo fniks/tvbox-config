@@ -2846,17 +2846,12 @@
     {
       "name": "YueChan•综合",
       "type": 0,
-      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u"
-    },
-    {
-      "name": "肥猫•综合",
-      "type": 0,
-      "url": "http://我不是.肥猫.live/TV/tvzb.txt"
+      "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u"
     },
     {
       "name": "Ray•综合",
       "type": 0,
-      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt"
+      "url": "https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt"
     },
     {
       "name": "初秋语•电台",
@@ -2866,22 +2861,17 @@
     {
       "name": "范明明•电台1",
       "type": 0,
-      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/fanmingming/live/main/radio/m3u/fm.m3u"
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/radio/m3u/fm.m3u"
     },
     {
       "name": "范明明•电台2",
       "type": 0,
-      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/fanmingming/live/main/radio/m3u/index.m3u"
-    },
-    {
-      "name": "16万•MV",
-      "type": 0,
-      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/lystv/short/main/影视/tvb/MTV.txt"
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/radio/m3u/index.m3u"
     },
     {
       "name": "YuanHsing•油管",
       "type": 0,
-      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/YuanHsing/YouTube_to_m3u/main/youtube.m3u"
+      "url": "https://raw.githubusercontent.com/YuanHsing/YouTube_to_m3u/main/youtube.m3u"
     },
     {
       "name": "FMM_IPV6",
