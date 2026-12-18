@@ -1,0 +1,47 @@
+{
+  "jsonSources": [
+    {
+      "name": "饭太硬(qist镜像)",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/fty.json",
+      "cache": "fty.json"
+    },
+    {
+      "name": "0821大合集(qist)",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
+      "cache": "0821.json"
+    },
+    {
+      "name": "摸鱼367(qist)",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/367.json",
+      "cache": "367.json"
+    },
+    {
+      "name": "香雅情在线规则",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/XYQ.json",
+      "cache": "XYQ.json"
+    },
+    {
+      "name": "俊哥Top98",
+      "url": "http://home.jundie.top:81/top98.json",
+      "cache": "top98.json",
+      "baseUrl": "http://home.jundie.top:81/top98.json"
+    }
+  ],
+  "liveSources": [
+    { "name": "范明明·ipv6", "type": 0, "url": "https://live.fanmingming.com/tv/m3u/ipv6.m3u" },
+    { "name": "老G·综合", "type": 0, "url": "https://tv.iill.top/m3u/Live" },
+    { "name": "老G·体育", "type": 0, "url": "https://tv.iill.top/m3u/Sport" },
+    { "name": "iptv-org·中国", "type": 0, "url": "https://iptv-org.github.io/iptv/countries/cn.m3u" },
+    { "name": "qist·电视直播", "type": 0, "url": "https://raw.githubusercontent.com/qist/tvbox/master/list.txt" },
+    { "name": "虎牙一起看", "type": 0, "url": "https://sub.ottiptv.cc/huyayqk.m3u" },
+    { "name": "斗鱼一起看", "type": 0, "url": "https://sub.ottiptv.cc/douyuyqk.m3u" },
+    { "name": "YY轮播", "type": 0, "url": "https://sub.ottiptv.cc/yylunbo.m3u" }
+  ],
+  "manualSubs": [
+    { "name": "饭太硬", "url": "http://www.饭太硬.tv/tv", "note": "JS跳转页，TVBox可直接填，脚本无法抓取" },
+    { "name": "肥猫", "url": "http://肥猫.com", "note": "同上" },
+    { "name": "OK影视", "url": "http://ok321.top/tv", "note": "仅推荐 OK/FongMi 版" },
+    { "name": "巧技", "url": "http://cdn.qiaoji8.com/tvbox.json" },
+    { "name": "XYQ原版", "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json" }
+  ]
+}
