@@ -62,6 +62,8 @@ async function fetchConfig(entry) {
 
 const DROP_LIVE_HOSTS = ['agit.ai', 'home.jundie.top', '127.0.0.1', 'ghp.ci'];
 const DROP_LIVE_URLS = ['我不是.肥猫.live/TV/tvzb.txt', 'lystv/short'];
+// 上游 jar 地址已 404 的站点回退到全局 jar，避免客户端拉包卡死
+const DROP_SITE_JAR_HOSTS = ['home.jundie.top'];
 
 // moeyy 镜像已不可靠，统一还原为 raw 直连
 function normalizeLive(u) {
@@ -70,7 +72,7 @@ function normalizeLive(u) {
 
 const out = {
   spider: '',
-  sites: [], siteKeys: new Set(),
+  sites: [], siteKeys: new Set(), siteNames: new Set(),
   lives: new Map(),
   parses: [], parseNames: new Set(),
   flags: new Set(),
@@ -80,14 +82,23 @@ const out = {
 for (const entry of UPSTREAMS.jsonSources) {
   console.log(`· ${entry.name}`);
   const { json, base } = await fetchConfig(entry);
-  if (!out.spider && json.spider) out.spider = absolutize(json.spider, base);
+  const upstreamSpider = json.spider ? absolutize(json.spider, base) : '';
+  if (!out.spider && upstreamSpider) out.spider = upstreamSpider;
 
   for (const s of json.sites ?? []) {
     if (!s.key || out.siteKeys.has(s.key)) continue;
     out.siteKeys.add(s.key);
     s.api = absolutize(s.api, base);
     s.jar = absolutize(s.jar, base);
+    // 类型3站点的爬虫类可能只存在于其上游自己的 jar 中：
+    // 用站点级 jar 字段回指上游 jar（新版内核支持，老内核忽略后走全局 jar）
+    if (s.type === 3 && !s.jar && upstreamSpider && upstreamSpider !== out.spider) s.jar = upstreamSpider;
+    if (s.jar && DROP_SITE_JAR_HOSTS.some(h => s.jar.includes(h))) delete s.jar;
     if (s.extras && typeof s.extras === 'string') s.extras = absolutize(s.extras, base);
+    let name = s.name || s.key;
+    if (out.siteNames.has(name)) name = `${name}·${s.key.slice(0, 8)}`;
+    out.siteNames.add(name);
+    s.name = name;
     out.sites.push(s);
   }
 
@@ -110,18 +121,18 @@ for (const entry of UPSTREAMS.jsonSources) {
   (json.hosts ?? []).forEach(h => out.hosts.push(h));
 }
 
-// 追加独立维护的优质直播源
-for (const l of UPSTREAMS.liveSources) out.lives.set(l.url.replace(/^https?:\/\//, ''), l);
+const EPG = 'https://epg.112114.xyz/?ch={name}&date={date}';
+for (const l of UPSTREAMS.liveSources) {
+  if (!out.lives.has(l.url.replace(/^https?:\/\//, ''))) out.lives.set(l.url.replace(/^https?:\/\//, ''), l);
+}
 
 const final = {
   "spider": out.spider,
-  "wallpaper": "",
   "sites": out.sites,
-  "lives": [...out.lives.values()],
+  "lives": [...out.lives.values()].map(l => ({ epg: EPG, ...l })),
   "parses": out.parses.slice(0, 20),
   "flags": [...out.flags],
   "hosts": out.hosts,
-  "livesEPG": "https://epg.112114.xyz/?ch={name}&date={date}",
 };
 
 fs.mkdirSync(path.join(ROOT, 'dist'), { recursive: true });
