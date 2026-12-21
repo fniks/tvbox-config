@@ -111,14 +111,14 @@ for (const entry of UPSTREAMS.jsonSources) {
     if (DROP_SITE_NAME.test(s.name || '')) continue;
     if (DROP_SITE_KEYS_EXACT.some(r => r.test(s.name || '') || r.test(s.key || ''))) continue;
     out.siteKeys.add(s.key);
-    s.api = absolutize(s.api, base);
+    s.api = cn(absolutize(s.api, base));
     s.jar = absolutize(s.jar, base);
     // 类型3站点的爬虫类可能只存在于其上游自己的 jar 中：
     // 用站点级 jar 字段回指上游 jar（新版内核支持，老内核忽略后走全局 jar）
     if (s.type === 3 && !s.jar && upstreamSpider && upstreamSpider !== out.spider) s.jar = upstreamSpider;
     if (s.jar && DROP_SITE_JAR_HOSTS.some(h => s.jar.includes(h))) delete s.jar;
     if (s.jar) s.jar = cn(s.jar);
-    if (s.extras && typeof s.extras === 'string') s.extras = absolutize(s.extras, base);
+    if (s.extras && typeof s.extras === 'string') s.extras = cn(absolutize(s.extras, base));
     let name = s.name || s.key;
     if (out.siteNames.has(name)) name = `${name}·${s.key.slice(0, 8)}`;
     out.siteNames.add(name);
@@ -141,6 +141,7 @@ for (const entry of UPSTREAMS.jsonSources) {
     const k = p.name || p.url;
     if (!k || out.parseNames.has(k)) continue;
     out.parseNames.add(k);
+    if (p.url) p.url = cn(p.url);
     out.parses.push(p);
   }
   (json.flags ?? []).forEach(f => out.flags.add(f));

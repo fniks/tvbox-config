@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>TVBox 接口状态</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:60px auto;padding:0 20px;color:#333}code{background:#f4f4f4;padding:2px 6px;border-radius:4px}#s{font-weight:bold}</style>
+</head><body>
+<h2>TVBox 自用接口</h2>
+<p>订阅地址：<code>/tvbox.json</code></p>
+<p>当前状态：<span id="s">检测中…</span></p>
+<script>
+fetch('/tvbox.json?t='+Date.now()).then(r=>r.json()).then(j=>{
+  document.getElementById('s').textContent='站点 '+j.sites.length+' · 直播 '+j.lives.length+' · 解析 '+j.parses.length;
+}).catch(()=>document.getElementById('s').textContent='读取失败');
+</script>
+</body></html>

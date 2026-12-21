@@ -1,0 +1,37 @@
+{
+  "siteKeys": [
+    "金牌影视",
+    "河马短剧",
+    "偷乐短剧",
+    "drpy_js_ddys",
+    "drpy_js_akjs"
+  ],
+  "liveUrls": [],
+  "detail": [
+    {
+      "kind": "site",
+      "name": "🏅金牌┃蓝光┃无广",
+      "why": "py运行时不支持"
+    },
+    {
+      "kind": "site",
+      "name": "🦛河马┃短剧┃热推",
+      "why": "py运行时不支持"
+    },
+    {
+      "kind": "site",
+      "name": "🤣偷乐┃短剧┃热推",
+      "why": "py运行时不支持"
+    },
+    {
+      "kind": "site",
+      "name": "采集┃低端影视(DRPY)",
+      "why": "HTTP 401"
+    },
+    {
+      "kind": "site",
+      "name": "采集┃爱看机器人(DRPY)",
+      "why": "HTTP 401"
+    }
+  ]
+}
