@@ -2,59 +2,59 @@
 
 整合社区热门合集（饭太硬镜像 / 摸鱼 / 香雅情 / 俊哥 Top98 等），一键生成通用 TVBox 主配置。
 
-## 产物
-
-- `dist/tvbox.json` — 主接口文件：约 200 个点播站点（按 官源/影视/动漫/短剧/采集/磁力·网盘/直播/搜索/工具 分类排序）、14 条直播线路（综合频道在前、轮播居中，央视/卫视/ipv6 等）、20 个解析、全局 jar（饭太硬系，1.4MB）。已按个人偏好剔除 教育/体育/广播/音乐 类源
-- `upstreams.json` — 上游清单（脚本抓取源 + 直播源 + 手动订阅源）
-- `scripts/build.mjs` — 合并脚本；`scripts/check.mjs` — 上游可用性体检
-
-## 导入 TVBox
-
-方式一（推荐，本机文件）：TVBox 设置 → 配置地址填
+## 订阅地址（按优先级）
 
 ```
-file:///storage/emulated/0/tvbox/tvbox.json
-```
-
-先把 `dist/tvbox.json` 复制到盒子 `tvbox` 目录（手机版直接选本地文件）。
-
-方式二（局域网共享）：在本机执行
-
-```bash
-cd dist && npx http-server -p 8182
-```
-
-盒子与电脑同一 Wi-Fi 时填 `http://<电脑IP>:8182/tvbox.json`。
-
-方式三（长期自用）：把 `dist/tvbox.json` 推到 GitHub 仓库，填 raw 地址（国内网络建议套 `https://gh-proxy.com/` 前缀）。
-
-## 订阅地址（按国内可达性排序）
-
-电视端直接填以下任一条：
-
-```
-https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json
-https://gcore.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json
+https://tvbox-config-kyy5t3a4gd5.qoder.zone/tvbox.json        ← 首选（Qoder Sites，国内可达）
+http://192.168.112.138:8182/tvbox.json                        ← 局域网应急（电脑起服务，电视同路由器）
 https://gh-proxy.com/https://raw.githubusercontent.com/fniks/tvbox-config/main/dist/tvbox.json
+https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json   ← 缓存约12h，purge.jsdelivr.net 可强刷
 ```
 
-- jsDelivr 对 `@main` 分支约缓存 12 小时，加查询参数无效。推送更新后如需立即生效：访问 `https://purge.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json` 清缓存，或临时改用固定版本地址 `https://cdn.jsdelivr.net/gh/fniks/tvbox-config@<commit短哈希>/dist/tvbox.json`。
-- 原 `raw.githubusercontent.com` 直连与 `ghproxy.net` 在部分网络环境不可达，故不再作首选。
+## 产物结构
 
-## 日常更新 / 维护
+- `dist/tvbox.json` — 主接口：194 站点（官源/影视/动漫/短剧/采集/磁力·网盘/直播/搜索/工具 分类排序）、14 直播线路、20 解析、全局 jar（饭太硬 fan，~1.4MB）
+- `site/` — Qoder Sites 发布目录（`tvbox.json` + 状态页 `index.html`），**build 后必须 `cp dist/tvbox.json site/tvbox.json` 再发布**
+- `upstreams.json` — 上游清单（抓取源 / 直播源 / manualSubs 手动订阅）
+- `cache/` — 上游快照 + `dead_blacklist.json` 死源黑名单（持久累积，防止死源复活）
 
-```bash
-node scripts/check.mjs    # 体检上游是否还活着
-node scripts/build.mjs    # 重新合并生成 dist/tvbox.json
-```
+## 脚本一览
 
-- 抓取失败会自动回退到 `cache/` 下最近一次的成功副本，不会生成残缺配置。
-- 想增删上游：编辑 `upstreams.json`；`jsonSources` 里换 `url` 即可，抓取失败时保留 `cache` 文件兜底。
-- 直播线路里 `type:0` 支持 m3u 和 TVBox txt 两种格式，EPG 统一走 `epg.112114.xyz`。
-- 部分社区源（饭太硬、肥猫、OK）是 JS 跳转页，脚本抓不了，但可直接填入支持多仓/跳转的客户端，见 `upstreams.json` 的 `manualSubs`。
+| 命令 | 作用 |
+|---|---|
+| `node scripts/build.mjs` | 合并上游生成 dist/tvbox.json；抓取失败自动回退 cache，不会出残缺配置 |
+| `node scripts/prune.mjs` | **严格体检**：直播必须解析出频道、接口站必须有内容（连通但空也判死）、py 规则直接剔除；结果合并进黑名单，下次 build 自动生效。连接超时记"暂保留"，网络稳定后重跑 |
+| `node scripts/check.mjs` | 上游整体可用性（JSON/m3u/txt 格式探测） |
+| `node scripts/verify.mjs` | `--lives/--misc/--sites` 分项验证（频道数、jar、EPG、直连站抽样） |
+| `node scripts/jar_scope.mjs` | 各上游 jar 归属与 csp 站点重合度分析 |
+
+## 发布流程（改完配置后）
+
+1. `node scripts/build.mjs && cp dist/tvbox.json site/tvbox.json`
+2. `git add -A && git commit && git push origin main`（GitHub 被 reset 就重试，不影响主渠道）
+3. Qoder Sites：让助手执行 prepare_site（新 actionId，descriptorStatus 从 pending 变 written 后重试同参数）→ publish_site → curl 验证线上 JSON
+4. 电视端重新填一次配置地址才会拉新（App 有本地缓存）
+
+## 关键规则与已踩的坑
+
+- **镜像只套 raw.githubusercontent**：`cn()` 对 gh-proxy 前缀先剥再套，防止双前缀 404；**csp_ 开头的类名必须原样保留**——曾误给类名加 `https://` 前缀，导致 165 个 jar 站全灭（症状：只有 js/采集站能用）
+- **jar 与 csp 类匹配**：全局 jar 是饭太硬 fan.txt，只覆盖 fty/0821 上游的 csp 类；摸鱼/香雅情/top98 的 csp 站已写入站点级 `jar` 字段回指各自上游 jar（新版内核支持，老内核忽略后可能报类不存在）
+- **py 规则站点一律剔除**：通用客户端无 Python 运行时
+- **客户端"Download already in progress" 卡死**：App 首次启动拉默认订阅（raw 域名不通）挂住下载线程，之后填什么地址都秒报"配置获取失败"。解法：强制停止 → 清除数据 → 重开再填
+- **电视端 timeout 但手机浏览器正常**：电视网络到该域名不通或老系统 TLS 握手失败，改用局域网 http:// 直连方案
+- **Manifest Malformed**：采集线路的播放地址失效，属上游片源问题；换线路/换播放器内核（IJK）/开解析兜底
+- 已按个人偏好过滤：教育/体育/广播/音乐/少儿类站点与直播（`DROP_SITE_NAME`、`DROP_LIVE_NAME`，在 build.mjs 顶部）
+- 直播源里 `type:0` 兼容 m3u 和 txt；EPG 统一 `epg.112114.xyz`
+- 饭太硬 jar 是壳加密（ftyguard so），静态审计不可行，csp 覆盖只能运行时验证（见 `jar_audit.mjs` 注释）
+
+## 日常维护节奏
+
+- 每 1–2 周或发现源失效时：`prune.mjs`（网络好时跑）→ `build.mjs` → 发布
+- 增删上游：编辑 `upstreams.json` 的 `jsonSources`（保留 cache 文件名做兜底）
+- 想永久屏蔽某站：把 key 加进 build.mjs 的 `DROP_SITE_KEYS_EXACT`
+- 上游全是社区公益维护，换域名/失效属正常，以脚本结果为准
 
 ## 注意
 
-- 上游全部为社区公益维护，随时可能换域名或失效，属正常现象，以 `check.mjs` 结果为准。
-- 公开直播源晚高峰易卡顿，优先用 `范明明·ipv6` / `iptv-org` 线路；家庭宽带支持 ipv6 时体验明显更好。
-- 配置仅供个人学习使用，请遵守内容版权相关规定。
+- 局域网服务是临时进程（node 单文件 http server，2 小时自动回收），重启方法见本文"发布流程"或让助手执行
+- 配置仅供个人学习使用，请遵守内容版权相关规定
