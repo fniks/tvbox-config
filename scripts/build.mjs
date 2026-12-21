@@ -62,7 +62,8 @@ async function fetchConfig(entry) {
 
 const DROP_LIVE_HOSTS = ['agit.ai', 'home.jundie.top', '127.0.0.1', 'ghp.ci'];
 const DROP_LIVE_URLS = ['我不是.肥猫.live/TV/tvzb.txt', 'lystv/short'];
-const DROP_SITE_NAME = /(少儿|儿童|启蒙|听书|评书|相声|教育|体育|看球|球迷|Jrs|篮球|足球|广播|电台|FM)/i;
+const DROP_SITE_NAME = /(少儿|儿童|启蒙|听书|评书|相声|教育|体育|看球|球迷|Jrs|篮球|足球|广播|电台|FM|音乐|MV|演唱会|DJ|歌曲|酷奇|有声|课堂|教学|小学|初中|高中|幼儿|兔小贝|播视童趣|急救|┃回放)/i;
+const DROP_SITE_KEYS_EXACT = [/^请勿信/, /神秘的哥哥们/];
 const DROP_LIVE_NAME = /(体育|电台|广播|少儿|教育)/;
 
 // 上游 jar 地址已 404 的站点回退到全局 jar，避免客户端拉包卡死
@@ -91,6 +92,7 @@ for (const entry of UPSTREAMS.jsonSources) {
   for (const s of json.sites ?? []) {
     if (!s.key || out.siteKeys.has(s.key)) continue;
     if (DROP_SITE_NAME.test(s.name || '')) continue;
+    if (DROP_SITE_KEYS_EXACT.some(r => r.test(s.name || '') || r.test(s.key || ''))) continue;
     out.siteKeys.add(s.key);
     s.api = absolutize(s.api, base);
     s.jar = absolutize(s.jar, base);
@@ -126,16 +128,44 @@ for (const entry of UPSTREAMS.jsonSources) {
   (json.hosts ?? []).forEach(h => out.hosts.push(h));
 }
 
-const EPG = 'https://epg.112114.xyz/?ch={name}&date={date}';
+// ---- 追加独立维护的优质直播源 ----
 for (const l of UPSTREAMS.liveSources) {
   if (DROP_LIVE_NAME.test(l.name || '')) continue;
   if (!out.lives.has(l.url.replace(/^https?:\/\//, ''))) out.lives.set(l.url.replace(/^https?:\/\//, ''), l);
 }
 
+const EPG = 'https://epg.112114.xyz/?ch={name}&date={date}';
+
+// ---- 站点分类 ----
+const CAT_ORDER = ['官源', '影视', '动漫', '短剧', '采集', '磁力·网盘', '直播', '搜索', '工具'];
+const CAT_RULES = [
+  ['工具', s => /配置|推送|本地视频|全速启动|辅助|我的云盘/.test(s.name)],
+  ['官源', s => /官源|爱奇艺|腾讯|优酷|芒果|央视|1905|咪咕|360(影视|┃)|^360$|CCTV/i.test(s.name)],
+  ['动漫', s => /动漫|日漫|樱花|异界|曼波|稀饭|NyaFun|DFun|番追/i.test(s.name)],
+  ['短剧', s => /短剧|短视|星芽|偷乐/.test(s.name)],
+  ['采集', s => /采集|DRPY|drpy/i.test(s.name)],
+  ['磁力·网盘', s => /盘|夸父|阿狸|磁力|Seed|6V|MP4|Alist|AList|云搜|宜搜|AliPS|UP云|资源|至臻|趣盘|团长|天翼|仓鼠|纸条|┃4K|玩偶/i.test(s.name)],
+  ['直播', s => /┃直播|直播\(|\bLive\b|虎牙|斗鱼|JustLive|哔哩直播|好趣|戏曲|娱乐|轮播/i.test(s.name)],
+  ['搜索', s => /搜搜|\(搜索\)|豆瓣|聚合搜|预告|荐影/i.test(s.name)],
+];
+function category(s) {
+  for (const [c, f] of CAT_RULES) if (f(s)) return c;
+  return '影视';
+}
+
+// ---- 直播线路排序：综合在前，轮播居中，特色在后 ----
+const LIVE_RANK = n => /综合|ipv4|ipv6|IPTV|iptv|中国|电视|Kimentanm|Ray|Supprise|YueChan|初秋语|范明明/i.test(n) ? 0 : /一起看|轮播/.test(n) ? 1 : 2;
+
 const final = {
   "spider": out.spider,
-  "sites": out.sites,
-  "lives": [...out.lives.values()].map(l => ({ epg: EPG, ...l })),
+  "sites": (() => {
+    out.sites.forEach(s => {
+      s._cat = category(s);
+      if (!s.name.includes('┃')) s.name = `${s._cat}┃${s.name}`;
+    });
+    return out.sites.sort((a, b) => CAT_ORDER.indexOf(a._cat) - CAT_ORDER.indexOf(b._cat)).map(({ _cat, ...s }) => s);
+  })(),
+  "lives": [...out.lives.values()].sort((a, b) => LIVE_RANK(a.name) - LIVE_RANK(b.name)).map(l => ({ epg: EPG, ...l })),
   "parses": out.parses.slice(0, 20),
   "flags": [...out.flags],
   "hosts": out.hosts,
