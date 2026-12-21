@@ -1,5 +1,5 @@
 {
-  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/fan.txt;md5;59126ce800be5972d1d4864b024aaabb",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/fan.txt;md5;59126ce800be5972d1d4864b024aaabb",
   "sites": [
     {
       "key": "drpy_js_360影视",
@@ -76,7 +76,7 @@
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "360",
@@ -761,7 +761,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "./XYQHiker/影搜.json",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_KubaCL",
@@ -772,7 +772,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.kubady2.com",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_MeijuTT",
@@ -783,7 +783,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.meijutt.net",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_MeijuMi",
@@ -793,7 +793,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_Xunlei8",
@@ -803,7 +803,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_Kuaikan",
@@ -813,7 +813,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_Bdys",
@@ -824,7 +824,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.yjys02.com",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_XYQHiker_哔嘀影视",
@@ -835,7 +835,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "./XYQHiker/哔嘀影视.json",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_Ddys",
@@ -845,7 +845,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_JianPian",
@@ -857,7 +857,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "http://39.108.238.168:20000",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_Ikanbot",
@@ -868,7 +868,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://v.aikanbot.com",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_Bili",
@@ -879,7 +879,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "./biliext/Bili.json",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_XYQHiker_农民影视",
@@ -890,7 +890,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "./XYQHiker/农民影视.json",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_XYQHiker_七新影视",
@@ -901,7 +901,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "./XYQHiker/七新影视.json",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_XYQHiker_可可影视",
@@ -912,7 +912,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "./XYQHiker/可可影视.json",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "nbys",
@@ -1228,7 +1228,7 @@
       "quickSearch": 0,
       "filterable": 1,
       "ext": "./biliext/Bili短剧.json",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_XYQHiker_爱你短剧",
@@ -1239,7 +1239,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "./XYQHiker/爱你短剧.json",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_XYQHiker_河马短剧",
@@ -1250,7 +1250,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "./XYQHiker/河马短剧.json",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_XYQHiker_短剧屋",
@@ -1261,7 +1261,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "./XYQHiker/短剧屋.json",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_biubiu_短视频",
@@ -1875,7 +1875,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "ext": "{\"username\":\"fanty\",\"password\":\"qqq111\",\"searchurl\":\"https://zhaoziyuan1.cc/so?filename={wd}\"}",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_AliPS",
@@ -1886,7 +1886,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "ext": "http://127.0.0.1:9978/file/XYQTVBox/alitoken.txt",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_Upyunso",
@@ -1897,7 +1897,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "ext": "http://127.0.0.1:9978/file/XYQTVBox/alitoken.txt",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_XYQHikerAL_玩偶哥哥",
@@ -1908,7 +1908,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "./XYQHiker/玩偶哥哥.json",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_XYQHikerAL_云盘资源",
@@ -1919,7 +1919,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "./XYQHiker/云盘资源.json",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_Mp4Mov",
@@ -1930,7 +1930,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.padmp4.com",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_New6v",
@@ -1941,7 +1941,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.xb6v.com",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_SeedHub",
@@ -1952,7 +1952,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.seedhub.cc",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_Czsapp",
@@ -1964,7 +1964,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.czys.top",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_Alist",
@@ -2206,7 +2206,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_Yj1211",
@@ -2217,7 +2217,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "DRJS_虎牙",
@@ -2227,7 +2227,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 0,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_XYQHiker_虎牙直播",
@@ -2238,7 +2238,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": "./XYQHiker/虎牙直播.json",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "抠搜",
@@ -2288,7 +2288,7 @@
       "name": "搜索┃豆瓣[js]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/%E8%B1%86%E7%93%A3.js",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "csp_Yisou",
@@ -2299,7 +2299,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "ext": "http://127.0.0.1:9978/file/XYQTVBox/alitoken.txt",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
       "key": "MDrive",
@@ -2359,7 +2359,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "type_flag": 0,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     }
   ],
   "lives": [
@@ -2367,19 +2367,19 @@
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "name": "Supprise",
       "type": 0,
-      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt"
+      "url": "https://gh-proxy.com/http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt"
     },
     {
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "name": "Kimentanm",
       "type": 0,
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
+      "url": "https://gh-proxy.com/https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
     },
     {
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "name": "初秋语•ipv4",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/qist/tvbox/master/list.txt"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/list.txt"
     },
     {
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
@@ -2397,13 +2397,13 @@
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "name": "YueChan•综合",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u"
     },
     {
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "name": "Ray•综合",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt"
     },
     {
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
@@ -2445,7 +2445,7 @@
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "name": "YuanHsing•油管",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/YuanHsing/YouTube_to_m3u/main/youtube.m3u"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/YuanHsing/YouTube_to_m3u/main/youtube.m3u"
     }
   ],
   "parses": [

@@ -69,6 +69,12 @@ const DROP_LIVE_NAME = /(体育|电台|广播|少儿|教育)/;
 // 上游 jar 地址已 404 的站点回退到全局 jar，避免客户端拉包卡死
 const DROP_SITE_JAR_HOSTS = ['home.jundie.top'];
 
+// 国内移动网络对 raw.githubusercontent.com 普遍不通，运行时 URL 统一套镜像
+const GH_MIRROR = 'https://gh-proxy.com/';
+function cn(u) {
+  return typeof u === 'string' && u.includes('raw.githubusercontent.com') ? GH_MIRROR + u : u;
+}
+
 // moeyy 镜像已不可靠，统一还原为 raw 直连
 function normalizeLive(u) {
   return u.replace(/^https?:\/\/github\.moeyy\.xyz\//, '');
@@ -100,6 +106,7 @@ for (const entry of UPSTREAMS.jsonSources) {
     // 用站点级 jar 字段回指上游 jar（新版内核支持，老内核忽略后走全局 jar）
     if (s.type === 3 && !s.jar && upstreamSpider && upstreamSpider !== out.spider) s.jar = upstreamSpider;
     if (s.jar && DROP_SITE_JAR_HOSTS.some(h => s.jar.includes(h))) delete s.jar;
+    if (s.jar) s.jar = cn(s.jar);
     if (s.extras && typeof s.extras === 'string') s.extras = absolutize(s.extras, base);
     let name = s.name || s.key;
     if (out.siteNames.has(name)) name = `${name}·${s.key.slice(0, 8)}`;
@@ -157,7 +164,7 @@ function category(s) {
 const LIVE_RANK = n => /综合|ipv4|ipv6|IPTV|iptv|中国|电视|Kimentanm|Ray|Supprise|YueChan|初秋语|范明明/i.test(n) ? 0 : /一起看|轮播/.test(n) ? 1 : 2;
 
 const final = {
-  "spider": out.spider,
+  "spider": cn(out.spider),
   "sites": (() => {
     out.sites.forEach(s => {
       s._cat = category(s);
@@ -165,7 +172,7 @@ const final = {
     });
     return out.sites.sort((a, b) => CAT_ORDER.indexOf(a._cat) - CAT_ORDER.indexOf(b._cat)).map(({ _cat, ...s }) => s);
   })(),
-  "lives": [...out.lives.values()].sort((a, b) => LIVE_RANK(a.name) - LIVE_RANK(b.name)).map(l => ({ epg: EPG, ...l })),
+  "lives": [...out.lives.values()].sort((a, b) => LIVE_RANK(a.name) - LIVE_RANK(b.name)).map(l => ({ epg: EPG, ...l, url: cn(l.url) })),
   "parses": out.parses.slice(0, 20),
   "flags": [...out.flags],
   "hosts": out.hosts,
