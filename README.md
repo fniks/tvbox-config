@@ -38,7 +38,7 @@ https://gcore.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json
 https://gh-proxy.com/https://raw.githubusercontent.com/fniks/tvbox-config/main/dist/tvbox.json
 ```
 
-- jsDelivr 有约 12 小时缓存，推送到 GitHub 后如未生效，访问 `https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json?v=任意数字` 或到 https://www.jsdelivr.com/tools/purge 清缓存。
+- jsDelivr 对 `@main` 分支约缓存 12 小时，加查询参数无效。推送更新后如需立即生效：访问 `https://purge.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json` 清缓存，或临时改用固定版本地址 `https://cdn.jsdelivr.net/gh/fniks/tvbox-config@<commit短哈希>/dist/tvbox.json`。
 - 原 `raw.githubusercontent.com` 直连与 `ghproxy.net` 在部分网络环境不可达，故不再作首选。
 
 ## 日常更新 / 维护
