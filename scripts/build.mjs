@@ -9,6 +9,13 @@ const UPSTREAMS = JSON.parse(fs.readFileSync(path.join(ROOT, 'upstreams.json'), 
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36';
 
+// prune.mjs 产出的死源黑名单（连通但无内容 / 404 / py 不受支持）
+let BLACKLIST = { siteKeys: [], liveUrls: [] };
+try { BLACKLIST = JSON.parse(fs.readFileSync(path.join(ROOT, 'cache/dead_blacklist.json'), 'utf8')); } catch { /* 首次构建无黑名单 */ }
+const DEAD_KEYS = new Set(BLACKLIST.siteKeys || []);
+const bareUrl = u => u.replace(/^https?:\/\/(gh-proxy\.com|ghproxy\.net|gh-proxy\.org|github\.moeyy\.xyz)\//, '').replace(/^https?:\/\//, '');
+const DEAD_LIVES = new Set((BLACKLIST.liveUrls || []).map(bareUrl));
+
 // 去掉 // 行注释与 /* */ 块注释（TVBox 上游配置常混入 JS 注释）
 function stripComments(text) {
   return text
@@ -69,10 +76,14 @@ const DROP_LIVE_NAME = /(体育|电台|广播|少儿|教育)/;
 // 上游 jar 地址已 404 的站点回退到全局 jar，避免客户端拉包卡死
 const DROP_SITE_JAR_HOSTS = ['home.jundie.top'];
 
-// 国内移动网络对 raw.githubusercontent.com 普遍不通，运行时 URL 统一套镜像
+// 国内移动网络对 raw.githubusercontent.com 普遍不通，运行时 URL 统一套单一镜像
 const GH_MIRROR = 'https://gh-proxy.com/';
+const MIRROR_PREFIX = /^https?:\/\/(gh-proxy\.com|ghproxy\.net|gh-proxy\.org|github\.moeyy\.xyz)\/(https?:\/\/)?/;
 function cn(u) {
-  return typeof u === 'string' && u.includes('raw.githubusercontent.com') ? GH_MIRROR + u : u;
+  if (typeof u !== 'string') return u;
+  let bare = u.replace(MIRROR_PREFIX, '');
+  if (!/^https?:\/\//.test(bare)) bare = 'https://' + bare.replace(/^\/+/, '');
+  return bare.includes('raw.githubusercontent.com') ? GH_MIRROR + bare : bare;
 }
 
 // moeyy 镜像已不可靠，统一还原为 raw 直连
@@ -96,7 +107,7 @@ for (const entry of UPSTREAMS.jsonSources) {
   if (!out.spider && upstreamSpider) out.spider = upstreamSpider;
 
   for (const s of json.sites ?? []) {
-    if (!s.key || out.siteKeys.has(s.key)) continue;
+    if (!s.key || out.siteKeys.has(s.key) || DEAD_KEYS.has(s.key)) continue;
     if (DROP_SITE_NAME.test(s.name || '')) continue;
     if (DROP_SITE_KEYS_EXACT.some(r => r.test(s.name || '') || r.test(s.key || ''))) continue;
     out.siteKeys.add(s.key);
@@ -122,6 +133,7 @@ for (const entry of UPSTREAMS.jsonSources) {
     if (DROP_LIVE_HOSTS.some(h => u.includes(h))) continue;
     if (DROP_LIVE_URLS.some(h => u.includes(h))) continue;
     const key = u.replace(/^https?:\/\//, '');
+    if (DEAD_LIVES.has(bareUrl(u))) continue;
     if (!out.lives.has(key)) out.lives.set(key, { name: (l.name || '直播').slice(0, 20), type: 0, url: u });
   }
 
@@ -138,6 +150,7 @@ for (const entry of UPSTREAMS.jsonSources) {
 // ---- 追加独立维护的优质直播源 ----
 for (const l of UPSTREAMS.liveSources) {
   if (DROP_LIVE_NAME.test(l.name || '')) continue;
+  if (DEAD_LIVES.has(bareUrl(l.url))) continue;
   if (!out.lives.has(l.url.replace(/^https?:\/\//, ''))) out.lives.set(l.url.replace(/^https?:\/\//, ''), l);
 }
 

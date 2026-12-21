@@ -503,20 +503,6 @@
       }
     },
     {
-      "key": "金牌影视",
-      "name": "🏅金牌┃蓝光┃无广",
-      "type": 3,
-      "api": "http://我不是.摸鱼儿.top/py/金牌影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2,
-      "ext": {
-        "site": "https://www.hkybqufgh.com,https://www.sizhengxt.com,https://0996zp.com,https://9zhoukj.com/,https://www.sizhengxt.com,https://www.tjrongze.com,https://www.jiabaide.cn,https://cqzuoer.com"
-      },
-      "jar": "http://我不是.摸鱼儿.top/by/jar/moyu.php;md5;0a9c6b44a20445a9b3c2a39763ef7cf1"
-    },
-    {
       "key": "彼岸",
       "name": "🍂菲菲┃蓝光┃弹幕",
       "type": 3,
@@ -1196,30 +1182,6 @@
       "filterable": 0
     },
     {
-      "key": "河马短剧",
-      "name": "🦛河马┃短剧┃热推",
-      "type": 3,
-      "api": "http://我不是.摸鱼儿.top/py/河马短剧.py",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2,
-      "jar": "http://我不是.摸鱼儿.top/by/jar/moyu.php;md5;0a9c6b44a20445a9b3c2a39763ef7cf1"
-    },
-    {
-      "key": "偷乐短剧",
-      "name": "🤣偷乐┃短剧┃热推",
-      "type": 3,
-      "api": "http://我不是.摸鱼儿.top/py/偷乐短剧.py",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2,
-      "jar": "http://我不是.摸鱼儿.top/by/jar/moyu.php;md5;0a9c6b44a20445a9b3c2a39763ef7cf1"
-    },
-    {
       "key": "csp_Bili短剧",
       "name": "短剧┃🐞哔哩短剧",
       "type": 3,
@@ -1410,20 +1372,6 @@
       "api": "https://api.kuaifan.tv/api.php/provide/vod",
       "searchable": 1,
       "changeable": 1
-    },
-    {
-      "key": "drpy_js_ddys",
-      "name": "采集┃低端影视(DRPY)",
-      "type": 3,
-      "api": "http://home.jundie.top:666/JS/dr_py/libs/drpy.min.js",
-      "ext": "http://home.jundie.top:666/JS/dr_py/js/ddys.js"
-    },
-    {
-      "key": "drpy_js_akjs",
-      "name": "采集┃爱看机器人(DRPY)",
-      "type": 3,
-      "api": "http://home.jundie.top:666/JS/dr_py/libs/drpy.min.js",
-      "ext": "http://home.jundie.top:666/JS/dr_py/js/爱看机器人.js"
     },
     {
       "key": "玩偶",
@@ -2367,13 +2315,13 @@
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "name": "Supprise",
       "type": 0,
-      "url": "https://gh-proxy.com/http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt"
     },
     {
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "name": "Kimentanm",
       "type": 0,
-      "url": "https://gh-proxy.com/https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
     },
     {
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
