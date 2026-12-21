@@ -80,10 +80,12 @@ const DROP_SITE_JAR_HOSTS = ['home.jundie.top'];
 const GH_MIRROR = 'https://gh-proxy.com/';
 const MIRROR_PREFIX = /^https?:\/\/(gh-proxy\.com|ghproxy\.net|gh-proxy\.org|github\.moeyy\.xyz)\/(https?:\/\/)?/;
 function cn(u) {
-  if (typeof u !== 'string') return u;
-  let bare = u.replace(MIRROR_PREFIX, '');
-  if (!/^https?:\/\//.test(bare)) bare = 'https://' + bare.replace(/^\/+/, '');
-  return bare.includes('raw.githubusercontent.com') ? GH_MIRROR + bare : bare;
+  if (typeof u !== 'string' || !u) return u;
+  const bare = u.replace(MIRROR_PREFIX, '');
+  // 仅对 github raw 套镜像；csp_类名、直连域名等原样返回
+  if (!bare.includes('raw.githubusercontent.com')) return u;
+  const fixed = /^https?:\/\//.test(bare) ? bare : 'https://' + bare.replace(/^\/+/, '');
+  return GH_MIRROR + fixed;
 }
 
 // moeyy 镜像已不可靠，统一还原为 raw 直连
