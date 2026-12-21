@@ -28,7 +28,20 @@ cd dist && npx http-server -p 8182
 
 方式三（长期自用）：把 `dist/tvbox.json` 推到 GitHub 仓库，填 raw 地址（国内网络建议套 `https://gh-proxy.com/` 前缀）。
 
-## 更新 / 维护
+## 订阅地址（按国内可达性排序）
+
+电视端直接填以下任一条：
+
+```
+https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json
+https://gcore.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json
+https://gh-proxy.com/https://raw.githubusercontent.com/fniks/tvbox-config/main/dist/tvbox.json
+```
+
+- jsDelivr 有约 12 小时缓存，推送到 GitHub 后如未生效，访问 `https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json?v=任意数字` 或到 https://www.jsdelivr.com/tools/purge 清缓存。
+- 原 `raw.githubusercontent.com` 直连与 `ghproxy.net` 在部分网络环境不可达，故不再作首选。
+
+## 日常更新 / 维护
 
 ```bash
 node scripts/check.mjs    # 体检上游是否还活着
