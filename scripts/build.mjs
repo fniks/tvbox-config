@@ -73,8 +73,10 @@ const DROP_SITE_NAME = /(少儿|儿童|启蒙|听书|评书|相声|教育|体育
 const DROP_SITE_KEYS_EXACT = [/^请勿信/, /神秘的哥哥们/];
 const DROP_LIVE_NAME = /(体育|电台|广播|少儿|教育)/;
 
-// 上游 jar 地址已 404 的站点回退到全局 jar，避免客户端拉包卡死
-const DROP_SITE_JAR_HOSTS = ['home.jundie.top'];
+// 上游 jar 域名已死（404 / 过期挂出售 / 超时）：摸鱼 .top 失联、.com 已是出售页、俊哥 jar 404
+const DEAD_JAR_HOSTS = ['我不是.摸鱼儿.top', '我不是.摸鱼儿.com', 'home.jundie.top', 'ghp.ci', 'agit.ai'];
+// 全局 fan jar 实际支持的 csp 类名（合并过程中累积，静态无法枚举 guard jar）
+const FAN_CLASSES = new Set();
 
 // 国内移动网络对 raw.githubusercontent.com 普遍不通，运行时 URL 统一套单一镜像
 const GH_MIRROR = 'https://gh-proxy.com/';
@@ -114,17 +116,23 @@ for (const entry of UPSTREAMS.jsonSources) {
     if (DROP_SITE_KEYS_EXACT.some(r => r.test(s.name || '') || r.test(s.key || ''))) continue;
     out.siteKeys.add(s.key);
     s.api = cn(absolutize(s.api, base));
-    s.jar = absolutize(s.jar, base);
-    // 类型3站点的爬虫类可能只存在于其上游自己的 jar 中：
-    // 用站点级 jar 字段回指上游 jar（新版内核支持，老内核忽略后走全局 jar）
-    if (s.type === 3 && !s.jar && upstreamSpider && upstreamSpider !== out.spider) s.jar = upstreamSpider;
-    if (s.jar && DROP_SITE_JAR_HOSTS.some(h => s.jar.includes(h))) delete s.jar;
-    if (s.jar) s.jar = cn(s.jar);
+    // 类型3站点的爬虫类可能只存在于其上游自己的 jar 中：站点级 jar 回指上游 jar（新版内核支持，老内核忽略后走全局 jar）
+    let effJar = absolutize(s.jar, base) || (s.type === 3 && upstreamSpider && upstreamSpider !== out.spider ? upstreamSpider : '');
+    if (effJar && DEAD_JAR_HOSTS.some(h => effJar.includes(h))) {
+      // jar 域名已死：类名在全局 fan jar 里(或js站)可去 jar 保留，否则必死剔除
+      if (/^csp_/.test(s.api) && !FAN_CLASSES.has(s.api)) {
+        console.log(`✘ ${(s.name || s.key).padEnd(20)} jar域名失效且类不在全局jar → 剔除`);
+        continue;
+      }
+      effJar = '';
+    }
+    if (effJar) s.jar = cn(effJar); else delete s.jar;
     if (s.extras && typeof s.extras === 'string') s.extras = cn(absolutize(s.extras, base));
     let name = s.name || s.key;
     if (out.siteNames.has(name)) name = `${name}·${s.key.slice(0, 8)}`;
     out.siteNames.add(name);
     s.name = name;
+    if (/^csp_/.test(s.api) && !s.jar) FAN_CLASSES.add(s.api);
     out.sites.push(s);
   }
 

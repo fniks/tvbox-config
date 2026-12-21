@@ -13,7 +13,7 @@ https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json   ← 缓存
 
 ## 产物结构
 
-- `dist/tvbox.json` — 主接口：194 站点（官源/影视/动漫/短剧/采集/磁力·网盘/直播/搜索/工具 分类排序）、14 直播线路、20 解析、全局 jar（饭太硬 fan，~1.4MB）
+- `dist/tvbox.json` — 主接口：123 站点（官源/影视/动漫/短剧/采集/磁力·网盘/直播/搜索/工具 分类排序）、14 直播线路、20 解析、全局 jar（饭太硬 fan，~1.4MB）
 - `site/` — Qoder Sites 发布目录（`tvbox.json` + 状态页 `index.html`），**build 后必须 `cp dist/tvbox.json site/tvbox.json` 再发布**
 - `upstreams.json` — 上游清单（抓取源 / 直播源 / manualSubs 手动订阅）
 - `cache/` — 上游快照 + `dead_blacklist.json` 死源黑名单（持久累积，防止死源复活）
@@ -38,7 +38,7 @@ https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json   ← 缓存
 ## 关键规则与已踩的坑
 
 - **镜像只套 raw.githubusercontent**：`cn()` 对 gh-proxy 前缀先剥再套，防止双前缀 404；**csp_ 开头的类名必须原样保留**——曾误给类名加 `https://` 前缀，导致 165 个 jar 站全灭（症状：只有 js/采集站能用）
-- **jar 与 csp 类匹配**：全局 jar 是饭太硬 fan.txt，只覆盖 fty/0821 上游的 csp 类；摸鱼/香雅情/top98 的 csp 站已写入站点级 `jar` 字段回指各自上游 jar（新版内核支持，老内核忽略后可能报类不存在）
+- **jar 与 csp 类匹配**：全局 jar 是饭太硬 fan.txt，只覆盖 fty/0821 上游的 csp 类；其余上游的 csp 站写入站点级 `jar` 字段回指各自 jar（新版内核支持，老内核忽略后可能报类不存在）。**上游 jar 域名死亡时（`DEAD_JAR_HOSTS`：摸鱼 .top/.com、home.jundie.top 等）自动剔除该类不在全局 jar 的站点**——摸鱼站（蓝光/无广系列）已因此整体移除，症状是"站点能点开但刷不出内容"
 - **py 规则站点一律剔除**：通用客户端无 Python 运行时
 - **客户端"Download already in progress" 卡死**：App 首次启动拉默认订阅（raw 域名不通）挂住下载线程，之后填什么地址都秒报"配置获取失败"。解法：强制停止 → 清除数据 → 重开再填
 - **电视端 timeout 但手机浏览器正常**：电视网络到该域名不通或老系统 TLS 握手失败，改用局域网 http:// 直连方案
