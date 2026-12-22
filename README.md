@@ -25,7 +25,7 @@ https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json   ← 缓存
 | 命令 | 作用 |
 |---|---|
 | `node scripts/build.mjs` | 合并上游生成 dist/tvbox.json；抓取失败自动回退 cache，不会出残缺配置 |
-| `node scripts/selfhost.mjs` | **build 后必须跑**：把 jar/js/ext 规则全部下载到 site/ 自托管，配置改写为 qoder.zone 直链，电视端彻底摆脱 gh-proxy |
+| `node scripts/selfhost.mjs` | **build 后必须跑**：按上游 `owner/repo/ref/path` 目录结构镜像下载到 site/（**不能打平改名**，见"坑"），jar/js/ext 全部改 qoder.zone 直链，并递归补抓 js 规则里的相对 import 依赖 |
 | `node scripts/fongmi.mjs` | **selfhost 后必须跑（FongMi 版）**：全局 spider 换为明文 jar_pg_spider.jar，剔除仅存在于饭太硬 guard 壳 jar 的 csp 站（见"坑"）|
 | `node scripts/test_sites.mjs` | 全量体检 287 站：采集站请求 ac=list、js 站校验规则、ext 站校验 JSON，产出 cache/site_test.json |
 | `node scripts/test_csp.mjs` | csp 站 jar 类名复核：解 zip 抽 classes.dex 扫 `com.github.catvod.spider.*` |
@@ -56,6 +56,7 @@ https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json   ← 缓存
 - 直播源里 `type:0` 兼容 m3u 和 txt；EPG 统一 `epg.112114.xyz`
 - 饭太硬 jar 是壳加密（ftyguard so），静态审计不可行，csp 覆盖只能运行时验证（见 `jar_audit.mjs` 注释）
 - **fan guard jar 与 FongMi 5.x 互斥**：`jar_fan.txt` 实为 ftyguard 壳（38KB dex + 加密 ftyshinidie.guard + 原生 .so），FongMi 无 ftyguard 运行时，导入即"几乎全部点播入口爬虫加载失败"。解法即 `fongmi.mjs`：全局 spider 用明文 `jar_pg_spider.jar`（影视/OK 原生爬虫集），XYQ 站保留明文 `jar_XYQ.jar` 站点级引用，guard-only 类（csp_XxxGuard 系）站点剔除。换内核后必须清除 App 数据再导入，旧 jar 缓存已设只读会导致仍加载失败
+- **js 规则站报"爬虫加载失败"多半是 import 404，不是 jar 问题**：qist js 合集里 123 个规则全部 `import '../lib/rulekit.js'` 相对导入，且 lib 依赖不出现在配置 JSON 里。v1 selfhost 把路径打平改名（`js_xxx.js`）后相对导入解析成 `/lib/rulekit.js` 直接 404，FongMi 初始化 js 爬虫即抛 SpiderLoadException，**全/ lite 配置一起报错**。v2 起 site/ 按上游目录结构镜像（`qist/tvbox/master/js/x.js` + `qist/tvbox/master/lib/*.js`），相对 import 与 ext 里 `$$$./lib/x.js` 自然命中；改脚本后验证方式：site/tvbox.json 中每个本站 .js 的全部相对 import 目标在 site/ 下必须存在（见 selfhost 尾部统计）
 
 ## 日常维护节奏
 
