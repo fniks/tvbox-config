@@ -69,8 +69,8 @@ async function fetchConfig(entry) {
 
 const DROP_LIVE_HOSTS = ['agit.ai', 'home.jundie.top', '127.0.0.1', 'ghp.ci'];
 const DROP_LIVE_URLS = ['我不是.肥猫.live/TV/tvzb.txt', 'lystv/short'];
-const DROP_SITE_NAME = /(少儿|儿童|启蒙|听书|评书|相声|教育|体育|看球|球迷|Jrs|篮球|足球|广播|电台|FM|音乐|MV|演唱会|DJ|歌曲|酷奇|有声|课堂|教学|小学|初中|高中|幼儿|兔小贝|播视童趣|急救|┃回放)/i;
-const DROP_SITE_KEYS_EXACT = [/^请勿信/, /神秘的哥哥们/];
+const DROP_SITE_NAME = /(少儿|儿童|启蒙|听书|评书|相声|教育|体育|看球|球迷|Jrs|篮球|足球|广播|电台|FM|音乐|MV|演唱会|DJ|歌曲|酷奇|有声|课堂|教学|小学|初中|高中|幼儿|兔小贝|播视童趣|急救|┃回放|┃电视|┃直播|^直播$|┃书籍|┃小说|┃音频|^酷狗$|^酷奇$|读书|有声书)/i;
+const DROP_SITE_KEYS_EXACT = [/^请勿信/, /神秘的哥哥们/, /^lf_js_lf_live$/, /^酷狗$/, /^AliShareEBook$/, /^csp_Kugou$/i, /EBook$/i, /^直播/, /直播\[js\]$/];
 const DROP_LIVE_NAME = /(体育|电台|广播|少儿|教育)/;
 
 // 上游 jar 域名已死（404 / 过期挂出售 / 超时）：摸鱼 .top 失联、.com 已是出售页、俊哥 jar 404

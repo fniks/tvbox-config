@@ -52,7 +52,7 @@ https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json   ← 缓存
 - **客户端"Download already in progress" 卡死**：App 首次启动拉默认订阅（raw 域名不通）挂住下载线程，之后填什么地址都秒报"配置获取失败"。解法：强制停止 → 清除数据 → 重开再填
 - **电视端 timeout 但手机浏览器正常**：电视网络到该域名不通或老系统 TLS 握手失败，改用局域网 http:// 直连方案
 - **Manifest Malformed**：采集线路的播放地址失效，属上游片源问题；换线路/换播放器内核（IJK）/开解析兜底
-- 已按个人偏好过滤：教育/体育/广播/音乐/少儿类站点与直播（`DROP_SITE_NAME`、`DROP_LIVE_NAME`，在 build.mjs 顶部）
+- 已按个人偏好过滤：**直播/电视/书籍/音频/音乐** 与教育/体育/广播/少儿类站点（`DROP_SITE_NAME`、`DROP_SITE_KEYS_EXACT`，在 build.mjs 顶部；2026-12-22 用户明确要求直播/书籍/音乐一律不要）。注意过滤发生在分类加前缀之前，通用名站点（如 key `lf_js_lf_live`）要用 key 精确剔除
 - 直播源里 `type:0` 兼容 m3u 和 txt；EPG 统一 `epg.112114.xyz`
 - 饭太硬 jar 是壳加密（ftyguard so），静态审计不可行，csp 覆盖只能运行时验证（见 `jar_audit.mjs` 注释）
 - **fan guard jar 与 FongMi 5.x 互斥**：`jar_fan.txt` 实为 ftyguard 壳（38KB dex + 加密 ftyshinidie.guard + 原生 .so），FongMi 无 ftyguard 运行时，导入即"几乎全部点播入口爬虫加载失败"。解法即 `fongmi.mjs`：全局 spider 用明文 `jar_pg_spider.jar`（影视/OK 原生爬虫集），XYQ 站保留明文 `jar_XYQ.jar` 站点级引用，guard-only 类（csp_XxxGuard 系）站点剔除。换内核后必须清除 App 数据再导入，旧 jar 缓存已设只读会导致仍加载失败
