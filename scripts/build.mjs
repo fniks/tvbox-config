@@ -132,6 +132,11 @@ for (const entry of UPSTREAMS.jsonSources) {
     if (s.extras && typeof s.extras === 'string') s.extras = cn(absolutize(s.extras, base));
     // XYQ 系规则挂在 ext 字段（./XYQHiker/xx.json），必须同样绝对化+套镜像，否则站点刷不出内容
     if (s.ext && typeof s.ext === 'string') s.ext = cn(absolutize(s.ext, base));
+    // ext 指向已死域名（摸鱼 api 等）→ 数据源失效，剔除整站
+    if (typeof s.ext === 'string' && DEAD_JAR_HOSTS.some(h => s.ext.includes(h))) {
+      console.log(`✘ ${(s.name || s.key).padEnd(20)} ext数据源已失效 → 剔除`);
+      continue;
+    }
     let name = s.name || s.key;
     if (out.siteNames.has(name)) name = `${name}·${s.key.slice(0, 8)}`;
     const extKey = [s.ext, s.extras].map(v => typeof v === 'string' ? v : v ? JSON.stringify(v) : '').join('|');

@@ -25,6 +25,7 @@ https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json   ← 缓存
 | 命令 | 作用 |
 |---|---|
 | `node scripts/build.mjs` | 合并上游生成 dist/tvbox.json；抓取失败自动回退 cache，不会出残缺配置 |
+| `node scripts/selfhost.mjs` | **build 后必须跑**：把 jar/js/ext 规则全部下载到 site/ 自托管，配置改写为 qoder.zone 直链，电视端彻底摆脱 gh-proxy |
 | `node scripts/prune.mjs` | **严格体检**：直播必须解析出频道、接口站必须有内容（连通但空也判死）、py 规则直接剔除；结果合并进黑名单，下次 build 自动生效。连接超时记"暂保留"，网络稳定后重跑 |
 | `node scripts/check.mjs` | 上游整体可用性（JSON/m3u/txt 格式探测） |
 | `node scripts/verify.mjs` | `--lives/--misc/--sites` 分项验证（频道数、jar、EPG、直连站抽样） |
@@ -32,10 +33,11 @@ https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json   ← 缓存
 
 ## 发布流程（改完配置后）
 
-1. `node scripts/build.mjs && cp dist/tvbox.json site/tvbox.json`
-2. `git add -A && git commit && git push origin main`（GitHub 被 reset 就重试，不影响主渠道）
-3. Qoder Sites：让助手执行 prepare_site（新 actionId，descriptorStatus 从 pending 变 written 后重试同参数）→ publish_site → curl 验证线上 JSON
-4. 电视端重新填一次配置地址才会拉新（App 有本地缓存）
+1. `node scripts/build.mjs && node scripts/selfhost.mjs`（selfhost 已同步写 site/tvbox.json，无需再手动 cp）
+2. 重新生成 lite 版：从 dist/tvbox.json 过滤 `!/^csp_/.test(api) && !jar` 的站点写入 site/tvbox-lite.json
+3. `git add -A && git commit && git push origin main`（GitHub 被 reset 就重试，不影响主渠道）
+4. Qoder Sites：让助手执行 prepare_site（新 actionId，descriptorStatus 从 pending 变 written 后重试同参数）→ publish_site → curl 验证线上 JSON
+5. 电视端重新填一次配置地址才会拉新（App 有本地缓存）
 
 ## 关键规则与已踩的坑
 
