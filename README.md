@@ -26,6 +26,9 @@ https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json   ← 缓存
 |---|---|
 | `node scripts/build.mjs` | 合并上游生成 dist/tvbox.json；抓取失败自动回退 cache，不会出残缺配置 |
 | `node scripts/selfhost.mjs` | **build 后必须跑**：把 jar/js/ext 规则全部下载到 site/ 自托管，配置改写为 qoder.zone 直链，电视端彻底摆脱 gh-proxy |
+| `node scripts/fongmi.mjs` | **selfhost 后必须跑（FongMi 版）**：全局 spider 换为明文 jar_pg_spider.jar，剔除仅存在于饭太硬 guard 壳 jar 的 csp 站（见"坑"）|
+| `node scripts/test_sites.mjs` | 全量体检 287 站：采集站请求 ac=list、js 站校验规则、ext 站校验 JSON，产出 cache/site_test.json |
+| `node scripts/test_csp.mjs` | csp 站 jar 类名复核：解 zip 抽 classes.dex 扫 `com.github.catvod.spider.*` |
 | `node scripts/prune.mjs` | **严格体检**：直播必须解析出频道、接口站必须有内容（连通但空也判死）、py 规则直接剔除；结果合并进黑名单，下次 build 自动生效。连接超时记"暂保留"，网络稳定后重跑 |
 | `node scripts/check.mjs` | 上游整体可用性（JSON/m3u/txt 格式探测） |
 | `node scripts/verify.mjs` | `--lives/--misc/--sites` 分项验证（频道数、jar、EPG、直连站抽样） |
@@ -52,6 +55,7 @@ https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json   ← 缓存
 - 已按个人偏好过滤：教育/体育/广播/音乐/少儿类站点与直播（`DROP_SITE_NAME`、`DROP_LIVE_NAME`，在 build.mjs 顶部）
 - 直播源里 `type:0` 兼容 m3u 和 txt；EPG 统一 `epg.112114.xyz`
 - 饭太硬 jar 是壳加密（ftyguard so），静态审计不可行，csp 覆盖只能运行时验证（见 `jar_audit.mjs` 注释）
+- **fan guard jar 与 FongMi 5.x 互斥**：`jar_fan.txt` 实为 ftyguard 壳（38KB dex + 加密 ftyshinidie.guard + 原生 .so），FongMi 无 ftyguard 运行时，导入即"几乎全部点播入口爬虫加载失败"。解法即 `fongmi.mjs`：全局 spider 用明文 `jar_pg_spider.jar`（影视/OK 原生爬虫集），XYQ 站保留明文 `jar_XYQ.jar` 站点级引用，guard-only 类（csp_XxxGuard 系）站点剔除。换内核后必须清除 App 数据再导入，旧 jar 缓存已设只读会导致仍加载失败
 
 ## 日常维护节奏
 
