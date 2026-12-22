@@ -5,37 +5,37 @@
       "key": "drpy_js_360影视",
       "name": "官源┃360[js]",
       "type": 3,
-      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/js_360%E5%BD%B1%E8%A7%86.js"
+      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/qist/tvbox/master/js/360%E5%BD%B1%E8%A7%86.js"
     },
     {
       "key": "drpy_js_奇珍异兽",
       "name": "官源┃爱奇艺[js]",
       "type": 3,
-      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/js_%E5%A5%87%E7%8F%8D%E5%BC%82%E5%85%BD.js"
+      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/qist/tvbox/master/js/%E5%A5%87%E7%8F%8D%E5%BC%82%E5%85%BD.js"
     },
     {
       "key": "drpy_js_百忙无果",
       "name": "官源┃芒果[js]",
       "type": 3,
-      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/js_%E7%99%BE%E5%BF%99%E6%97%A0%E6%9E%9C.js"
+      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/qist/tvbox/master/js/%E7%99%BE%E5%BF%99%E6%97%A0%E6%9E%9C.js"
     },
     {
       "key": "drpy_js_腾云驾雾",
       "name": "官源┃腾讯[js]",
       "type": 3,
-      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/js_%E8%85%BE%E4%BA%91%E9%A9%BE%E9%9B%BE.js"
+      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/qist/tvbox/master/js/%E8%85%BE%E4%BA%91%E9%A9%BE%E9%9B%BE.js"
     },
     {
       "key": "drpy_js_优酷",
       "name": "官源┃优酷[js]",
       "type": 3,
-      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/js_%E4%BC%98%E9%85%B7.js"
+      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/qist/tvbox/master/js/%E4%BC%98%E9%85%B7.js"
     },
     {
       "key": "drpy_js_我的哔哩",
       "name": "弹幕┃我的哔哩[js]",
       "type": 3,
-      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/js_%E6%88%91%E7%9A%84%E5%93%94%E5%93%A9.js",
+      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/qist/tvbox/master/js/%E6%88%91%E7%9A%84%E5%93%94%E5%93%A9.js",
       "style": {
         "type": "rect",
         "ratio": 1.597
@@ -46,27 +46,27 @@
       "key": "drpy_js_酷6网",
       "name": "聚合┃酷6网[js]",
       "type": 3,
-      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/js_%E9%85%B76%E7%BD%91.js",
+      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/qist/tvbox/master/js/%E9%85%B76%E7%BD%91.js",
       "changeable": 0
     },
     {
       "key": "drpy_js_网易公版影像",
       "name": "聚合┃网易公版[js]",
       "type": 3,
-      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/js_%E7%BD%91%E6%98%93%E5%85%AC%E7%89%88%E5%BD%B1%E5%83%8F.js",
+      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/qist/tvbox/master/js/%E7%BD%91%E6%98%93%E5%85%AC%E7%89%88%E5%BD%B1%E5%83%8F.js",
       "changeable": 0
     },
     {
       "key": "drpy_js_NyaFun",
       "name": "动漫┃NyaFun[js]",
       "type": 3,
-      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/js_NyaFun.js"
+      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/qist/tvbox/master/js/NyaFun.js"
     },
     {
       "key": "去看吧",
       "name": "🫣看吧┃动漫┃蓝光",
       "type": 3,
-      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/js_%E5%8E%BB%E7%9C%8B%E5%90%A7.js"
+      "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/qist/tvbox/master/js/%E5%8E%BB%E7%9C%8B%E5%90%A7.js"
     },
     {
       "key": "百度",
