@@ -11,6 +11,16 @@
       "cache": "0821.json"
     },
     {
+      "name": "js大合集(qist)",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/js.json",
+      "cache": "js.json"
+    },
+    {
+      "name": "0826(qist同fan jar)",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/0826.json",
+      "cache": "0826.json"
+    },
+    {
       "name": "摸鱼367(qist)",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/367.json",
       "cache": "367.json"

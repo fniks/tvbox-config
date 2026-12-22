@@ -10,7 +10,8 @@ const BASE = 'https://tvbox-config-kyy5t3a4gd5.qoder.zone/';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36';
 
 let text = fs.readFileSync(path.join(ROOT, 'dist/tvbox.json'), 'utf8');
-const urls = [...new Set(text.match(/https:\/\/gh-proxy\.com\/https:\/\/raw\.githubusercontent\.com\/[^"\\\s;]+/g) || [])];
+// 网盘站 ext 形如 "真实URL$$$token存储键$$$参数"，URL 部分止于 $，只下载/改写真实部分
+const urls = [...new Set(text.match(/https:\/\/gh-proxy\.com\/https:\/\/raw\.githubusercontent\.com\/[^"\\\s;$]+/g) || [])];
 console.log('待自托管资源:', urls.length);
 
 let ok = 0, fail = 0;
