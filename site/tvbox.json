@@ -1,5 +1,5 @@
 {
-  "spider": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_fan.txt;md5;59126ce800be5972d1d4864b024aaabb",
+  "spider": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2",
   "sites": [
     {
       "key": "drpy_js_360影视",
@@ -40,275 +40,6 @@
       "quickSearch": 1,
       "searchable": 1,
       "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
-    },
-    {
-      "key": "AiDj",
-      "name": "❤️AI剧┃弹幕",
-      "type": 3,
-      "api": "csp_AiDjGuard",
-      "quickSearch": 0,
-      "searchable": 1,
-      "changeable": 0
-    },
-    {
-      "key": "粤迷",
-      "name": "🦊粤迷┃港剧",
-      "type": 3,
-      "api": "csp_MaiDuiDuiGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "韩剧",
-      "name": "🐱韩迷┃外剧",
-      "type": 3,
-      "api": "csp_HanquanGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "光影",
-      "name": "🌞光影┃不卡",
-      "type": 3,
-      "api": "csp_T4Guard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "rfOIzPkSUkANv6AT2prC8aD6+WjK3tPozSUvL572CklJZV9L6ysy+LVxZfJR1dM5o3ePLoIPjnos/W4yTqlgUtqU/aeuWHa5fKzelf2sVzGilRkvdFcCpBwt4dB24J1GEdZi4DsMHkz6Ge+zjX/4lHrfVcSOjIFNIHP1TGLmwiCpZd34DfAtn2npr5u6BiYW36CCIID+khfgtA1QQQjazWJBV3hjZT57WbmPs4WoqoDf3MGfd+4AaVzVjPnSLAOD2edXSp3gLgdURjXO5rPlrsRhysXbhlAyQA15/MbFhVwQeGBiKp/Om1PLYiw01LYiplgqx1mxcnCu3SSrfadD2cKgPdJhQi6Ns55eNIeZoiEWrnfgxcAnnhd5nWDZ67WBbRK1YBs1pV05B3ICXao4njVgOB+AbpZJjzs+4PgYLocnQhq0w5RxRFDq1REMpMgSdgE8wYzUtzPO0HcKhCUb01/DQiU9Iy/kZor8+cABH603aMYHOqNXQFJ4R4LFZ8IbYaWLmqhvUm8iQV0ZLHj4NqF+uQnjy89nsQQT2q8FzQG9bod3dmQXCuRaHYCS9ghnVTWCd8TE2CIhY02jyXbE3APr+YN9l/ey1FgdYR7G4c9ZlkHOpEtorwSksB/tkX1+AA=="
-    },
-    {
-      "key": "厂长",
-      "name": "📔厂长┃不卡",
-      "type": 3,
-      "api": "csp_NewCzGuard",
-      "timeout": 10,
-      "playerType": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "立播",
-      "name": "🌟立播┃不卡",
-      "type": 3,
-      "api": "csp_LibvioGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt",
-        "siteUrl": "https://www.libvio.pw/"
-      }
-    },
-    {
-      "key": "瓜子",
-      "name": "👀瓜子┃不卡",
-      "type": 3,
-      "api": "csp_AppgzGuard",
-      "timeout": 15,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "比特",
-      "name": "🍄比特┃不卡",
-      "type": 3,
-      "api": "csp_BttwooGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "花生",
-      "name": "🥜花生┃不卡",
-      "type": 3,
-      "api": "csp_HuashuGuard",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "糯米",
-      "name": "🍓糯米┃秒播",
-      "type": 3,
-      "api": "csp_NmyswvGuard",
-      "timeout": 15,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "文采",
-      "name": "💮文采┃秒播",
-      "type": 3,
-      "api": "csp_JpysGuard",
-      "timeout": 10,
-      "playerType": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "奶酪",
-      "name": "🧀奶酪┃秒播",
-      "type": 3,
-      "api": "csp_T4Guard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "rfOIzPkSUkANv6AT2prC8en3+Trbx4jq3i8iepe3AAlFJlcJ8nEyo7U0Zv5Ly99uvDeRbsAQwngm4DhwCew4GZ2NpO2FWja5GbiLw/2+VyOxmwVkfRMWv4r7F0yFFcgHZdBu8XhZS17qCOz4hFXmThTNJJ6r6izqIDiy35MRVt1r5SFVFYMtnUTQrp+ZBiYW36CCI5fykR7RtA1QQQjazGJoVUFvZT57WbmPsbmEq4PL3sG/d+4AaXHujcfaLgOj2edXRYrRLyZgRDXu5rPlrch5yOPchlAyQA15/MbFhVwQeGBiKp/Ol0PSYQ0L1LYiplgqx0aqcFWB3SSrfadD1ta+PdJhQi6Ns55eNKyCrQIerEX3CWe/XK76nWvQ56ODrocvbicwZNeFBEManAuunz1sNQ2DrzHETbmz4uIhIKURTSi2DzPpheVx1xMUpM0KdwYvDStMdYpN338GiDAa0ljQjoKl4a1pZL7G+94WHpgTaMYHOYBZQWdjR4LFZ8IbYaWLmbViXGQ0Q1467upx9DPMuiXhyvxJcKCd25sXD7kQb7RxdFMuy0DUzXHYRuD9"
-    },
-    {
-      "key": "剧迷",
-      "name": "🍊橘猫┃多线",
-      "type": 3,
-      "api": "csp_JumiTvGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "热播",
-      "name": "📺热播┃多线",
-      "type": 3,
-      "api": "csp_AppTTGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "uqGL1bNENExT7/hGxpSE5qU="
-    },
-    {
-      "key": "风云",
-      "name": "☁️风云┃多线",
-      "type": 3,
-      "api": "csp_FyGuard",
-      "ext": {
-        "type": "video",
-        "name": "Fy"
-      },
-      "quickSearch": 1,
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "荐片",
-      "name": "🥝荐片┃多线",
-      "type": 3,
-      "api": "csp_JPJGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "皮蛋",
-      "name": "🏝皮蛋┃多线",
-      "type": 3,
-      "api": "csp_PianDiGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "Bili",
-      "name": "🅱哔哔合集┃弹幕",
-      "type": 3,
-      "api": "csp_BiliGuard",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "json": "https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt"
-      }
-    },
-    {
-      "key": "原创",
-      "name": "☀原创┃不卡",
-      "type": 3,
-      "api": "csp_YCyzGuard",
-      "timeout": 10,
-      "playerType": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "Lib",
-      "name": "🌟立播┃秒播",
-      "type": 3,
-      "api": "csp_LibvioGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt",
-        "from": "4k|auto"
-      }
-    },
-    {
-      "key": "溢彩",
-      "name": "💡流光┃秒播",
-      "type": 3,
-      "api": "csp_AppSxGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "rfOb1uAWbkRHp7hdxprG9un3+T/f19e82TUvZMviAElDfhsS/jcju7U0fe1MnN1h63CTaYIPjmEw9C0qVsgBO8um85+eGlSkG/r2q6m0DA=="
-    },
-    {
-      "key": "萌米",
-      "name": "👀萌米┃多线",
-      "type": 3,
-      "api": "csp_AppTTGuard",
-      "timeout": 10,
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "uqGL1bNENEIVq+dC1p/Y9uWjuA=="
-    },
-    {
-      "key": "兄弟",
-      "name": "🍊水星┃多线",
-      "type": 3,
-      "api": "csp_AppSxGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "rfOb1uAWbkRHp7hdxprG9un3+SLP183q3ik3cJDiAwlFdF8L6SIvrvc9LrpTyIg76T7QJZdEkWNj43wiSaA0TJyQpu2IF2jsSLWFx7WkAmG40hFxJ1tI+Jf+EVG8DtoDRcNi+TtVGULnWrSz3EWnVcxR3EJhXnrwYWe1kJtNW5txuHAO"
-    },
-    {
-      "key": "欢视",
-      "name": "👓欢视┃多线",
-      "type": 3,
-      "api": "csp_AppTTGuard",
-      "timeout": 10,
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "uqGL1bNENExT9fFAy5mE5qU="
     },
     {
       "key": "drpy_js_我的哔哩",
@@ -378,8 +109,7 @@
       "type": 3,
       "api": "csp_TGYunPanLocal",
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://t.me/$$$hao115,guaguale115,dianyingshare,XiangxiuNB,yunpanpan,kuakeyun,zaihuayun,Quark_Movies,alyp_4K_Movies,vip115hot,yunpanshare,ucwangpan,Quark_Share_Channel,Aliyundrive_Share_Channel,shareAliyun,ikiviyyp,wanwansubchat,wangpanziyuan2021,alyp_1,quanziyuanshe$$$socks5://127.0.0.1:10172$$$1",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://t.me/$$$hao115,guaguale115,dianyingshare,XiangxiuNB,yunpanpan,kuakeyun,zaihuayun,Quark_Movies,alyp_4K_Movies,vip115hot,yunpanshare,ucwangpan,Quark_Share_Channel,Aliyundrive_Share_Channel,shareAliyun,ikiviyyp,wanwansubchat,wangpanziyuan2021,alyp_1,quanziyuanshe$$$socks5://127.0.0.1:10172$$$1"
     },
     {
       "key": "Youtube",
@@ -401,8 +131,7 @@
       "style": {
         "type": "rect",
         "ratio": 1.77
-      },
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      }
     },
     {
       "key": "酷狗",
@@ -410,8 +139,7 @@
       "type": 3,
       "api": "csp_Kugou",
       "searchable": 1,
-      "changeable": 0,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "changeable": 0
     },
     {
       "key": "AliShareEBook",
@@ -426,8 +154,7 @@
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$./json/alishare.ebook.txt$$$db$$$1",
       "style": {
         "type": "list"
-      },
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      }
     },
     {
       "key": "荐片弹幕版",
@@ -438,8 +165,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/json_jianpian.json$$$1",
-      "timeout": 60,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "timeout": 60
     },
     {
       "key": "Bdys_spider",
@@ -450,8 +176,7 @@
       "quickSearch": 1,
       "searchable": 1,
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.bdys03.com/$$$null$$$1",
-      "timeout": 30,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "timeout": 30
     },
     {
       "key": "天天",
@@ -459,8 +184,7 @@
       "type": 3,
       "api": "csp_TTian",
       "playerType": 1,
-      "ext": "http://op.ysdqjs.cn$$$null$$$1",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "http://op.ysdqjs.cn$$$null$$$1"
     },
     {
       "key": "追剧",
@@ -468,8 +192,7 @@
       "type": 3,
       "api": "csp_TTian",
       "playerType": 1,
-      "ext": "http://app.kzjtv.com$$$null$$$1",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "http://app.kzjtv.com$$$null$$$1"
     },
     {
       "key": "PikPakShare",
@@ -481,8 +204,7 @@
       "changeable": 1,
       "filterable": 0,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$./json/pikpakclass.json$$$./json/pikpakclass.json.db.gz",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$./json/pikpakclass.json$$$./json/pikpakclass.json.db.gz"
     },
     {
       "key": "AliShare",
@@ -494,8 +216,7 @@
       "changeable": 1,
       "filterable": 0,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$./json/alishare.txt$$$db$$$1",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$./json/alishare.txt$$$db$$$1"
     },
     {
       "key": "ThunderShare",
@@ -507,8 +228,7 @@
       "changeable": 1,
       "filterable": 0,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$./json/thundershare.txt",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$./json/thundershare.txt"
     },
     {
       "key": "QuarkShare",
@@ -520,8 +240,7 @@
       "changeable": 1,
       "filterable": 0,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$./json/quarkshare.txt",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$./json/quarkshare.txt"
     },
     {
       "key": "115Share",
@@ -537,8 +256,7 @@
       "style": {
         "type": "list",
         "ratio": 1.1
-      },
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      }
     },
     {
       "key": "UCShare",
@@ -554,8 +272,7 @@
       "style": {
         "type": "list",
         "ratio": 1.1
-      },
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      }
     },
     {
       "key": "SambaShare",
@@ -567,8 +284,7 @@
       "changeable": 0,
       "filterable": 0,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$./json/sambashare.txt",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$./json/sambashare.txt"
     },
     {
       "key": "Wobg",
@@ -579,8 +295,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://wobge.run.goorm.io$$$null$$$1$$$./wogg.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://wobge.run.goorm.io$$$null$$$1$$$./wogg.json"
     },
     {
       "key": "yydsys",
@@ -591,8 +306,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://tv.yydsys.top/$$$null$$$1$$$./wogg.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://tv.yydsys.top/$$$null$$$1$$$./wogg.json"
     },
     {
       "key": "蜡笔网盘",
@@ -603,8 +317,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://duopan.fun/$$$noproxy$$$1$$$./json/wogg.json$$$LABI",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://duopan.fun/$$$noproxy$$$1$$$./json/wogg.json$$$LABI"
     },
     {
       "key": "Xinshijue",
@@ -615,8 +328,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.80yy3.com/$$$1$$$./lib/wogg.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.80yy3.com/$$$1$$$./lib/wogg.json"
     },
     {
       "key": "Moli",
@@ -627,8 +339,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.hdmoli.pro/$$$null$$$1$$$./json/moli.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.hdmoli.pro/$$$null$$$1$$$./json/moli.json"
     },
     {
       "key": "Bt0",
@@ -639,8 +350,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$null$$$null$$$1",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$null$$$null$$$1"
     },
     {
       "key": "ddys",
@@ -651,8 +361,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://ddys.pro/$$$proxy$$$1$$$",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://ddys.pro/$$$proxy$$$1$$$"
     },
     {
       "key": "美剧迷",
@@ -663,8 +372,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 30,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.meijumi.xyz/$$$null$$$1",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.meijumi.xyz/$$$null$$$1"
     },
     {
       "key": "Ppxzy",
@@ -675,8 +383,7 @@
       "changeable": 1,
       "filterable": 1,
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://ppxzy.net/$$$null",
-      "timeout": 30,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "timeout": 30
     },
     {
       "key": "4KHDR",
@@ -686,8 +393,7 @@
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$http://127.0.0.1:9978/file/TV/4khdr.txt",
       "quickSearch": 1,
       "changeable": 1,
-      "timeout": 60,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "timeout": 60
     },
     {
       "key": "校长影视",
@@ -697,8 +403,7 @@
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
       "quickSearch": 1,
       "changeable": 1,
-      "timeout": 30,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "timeout": 30
     },
     {
       "key": "Hdhive",
@@ -709,8 +414,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://hdhive.online$$$noproxy$$$1$$$http://127.0.0.1:9978/file/TV/hdhive.txt",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://hdhive.online$$$noproxy$$$1$$$http://127.0.0.1:9978/file/TV/hdhive.txt"
     },
     {
       "key": "Gaoqing",
@@ -721,8 +425,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://gaoqing.la/$$$proxy$$$1",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://gaoqing.la/$$$proxy$$$1"
     },
     {
       "key": "音范丝",
@@ -733,8 +436,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.yinfans.me/$$$proxy$$$1",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.yinfans.me/$$$proxy$$$1"
     },
     {
       "key": "小紙條",
@@ -745,8 +447,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "timeout": 30,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "timeout": 30
     },
     {
       "key": "盤搜索",
@@ -756,8 +457,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "timeout": 30,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "timeout": 30
     },
     {
       "key": "找資源",
@@ -767,8 +467,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "timeout": 30,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "timeout": 30
     },
     {
       "key": "易搜",
@@ -776,8 +475,7 @@
       "type": 3,
       "api": "csp_YiSo",
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "timeout": 30,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "timeout": 30
     },
     {
       "key": "drpy_js_酷云77",
@@ -1449,19 +1147,7 @@
       "api": "csp_Market",
       "searchable": 0,
       "changeable": 0,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/json_market.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
-    },
-    {
-      "key": "即看",
-      "name": "🐻即看┃多线┃纯净",
-      "type": 3,
-      "api": "csp_AppSxGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": "rfOX1voDIQhH8epBwtCFsub1+2maloq8lmJuL821WUsZJAZft2UtrrwhKK5Zxt1toWyFctBUmThhuDAjVuU="
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/json_market.json"
     },
     {
       "key": "csp_XYQHiker_影搜",
@@ -1513,8 +1199,7 @@
       "api": "csp_Xunlei8",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "filterable": 1
     },
     {
       "key": "csp_Kuaikan",
@@ -1523,8 +1208,7 @@
       "api": "csp_Kuaikan",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "filterable": 1
     },
     {
       "key": "csp_Bdys",
@@ -1555,8 +1239,7 @@
       "api": "csp_Ddys",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "filterable": 1
     },
     {
       "key": "csp_JianPian",
@@ -1589,8 +1272,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/biliext_Bili.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/biliext_Bili.json"
     },
     {
       "key": "csp_XYQHiker_农民影视",
@@ -1624,26 +1306,6 @@
       "filterable": 1,
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/XYQHiker_%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.json",
       "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
-    },
-    {
-      "key": "Dm84",
-      "name": "🚌巴士┃动漫",
-      "type": 3,
-      "api": "csp_Dm84Guard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "Anime1",
-      "name": "🐾日本┃动漫",
-      "type": 3,
-      "api": "csp_Anime1Guard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
     },
     {
       "key": "drpy_js_NyaFun",
@@ -1707,20 +1369,6 @@
       "api": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/js_%E5%8E%BB%E7%9C%8B%E5%90%A7.js"
     },
     {
-      "key": "爱刷",
-      "name": "♻️爱刷┃短视",
-      "type": 3,
-      "api": "csp_SsspGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "ext": {}
-    },
-    {
       "key": "csp_Bili短剧",
       "name": "短剧┃🐞哔哩短剧",
       "type": 3,
@@ -1728,8 +1376,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/biliext_Bili%E7%9F%AD%E5%89%A7.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/biliext_Bili%E7%9F%AD%E5%89%A7.json"
     },
     {
       "key": "csp_XYQHiker_爱你短剧",
@@ -1879,97 +1526,6 @@
       "changeable": 1
     },
     {
-      "key": "玩偶",
-      "name": "👽玩偶哥哥┃4K弹幕",
-      "type": 3,
-      "api": "csp_WoGGGuard",
-      "timeout": 30,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt"
-      }
-    },
-    {
-      "key": "seed",
-      "name": "💡聚剧┃四盘",
-      "type": 3,
-      "api": "csp_SeedhubGuard",
-      "ext": "5++kwLhNYm9UrO9wh7Dl7eKamTee4s/5",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "indexs": 0
-    },
-    {
-      "key": "新6V",
-      "name": "🧲新6V┃磁力",
-      "type": 3,
-      "api": "csp_SixVGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "https://www.xb6v.com/"
-    },
-    {
-      "key": "ZPan",
-      "name": "🎈盘搜┃四盘",
-      "type": 3,
-      "api": "csp_S_zpsGuard",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "siteUrl": "http://107.173.211.148/"
-      },
-      "indexs": 0,
-      "style": {
-        "type": "list"
-      }
-    },
-    {
-      "key": "JPan",
-      "name": "🦋易搜┃四盘",
-      "type": 3,
-      "api": "csp_S_zpsGuard",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "siteUrl": "https://so.252035.xyz/"
-      },
-      "indexs": 0,
-      "style": {
-        "type": "list"
-      }
-    },
-    {
-      "key": "YpanSo",
-      "name": "🐌盘她┃夸父",
-      "type": 3,
-      "api": "csp_YpanSoGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt"
-      }
-    },
-    {
-      "key": "BpanSo",
-      "name": "🐞盘他┃嘟嘟",
-      "type": 3,
-      "api": "csp_BpanSoGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt"
-      }
-    },
-    {
       "key": "drpy_js_磁力熊搜索",
       "name": "磁力·网盘┃搜索 | 磁力熊[js]",
       "type": 3,
@@ -2005,8 +1561,7 @@
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$./json/pushshare.txt$$$db$$$1",
       "style": {
         "type": "list"
-      },
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      }
     },
     {
       "key": "Wogg",
@@ -2017,8 +1572,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.wogg.net/$$$null$$$1$$$./wogg.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.wogg.net/$$$null$$$1$$$./wogg.json"
     },
     {
       "key": "Mogg",
@@ -2029,8 +1583,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$http://mogg.top/$$$noproxy$$$1$$$./lib/wogg.json$$$MOGG",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$http://mogg.top/$$$noproxy$$$1$$$./lib/wogg.json$$$MOGG"
     },
     {
       "key": "土豆",
@@ -2041,8 +1594,7 @@
       "filterable": 0,
       "changeable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://tudou.lvdoui.top/$$$proxy$$$1$$$./lib/wog.json$$$TUDOU",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://tudou.lvdoui.top/$$$proxy$$$1$$$./lib/wog.json$$$TUDOU"
     },
     {
       "key": "小米网盘",
@@ -2053,8 +1605,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://mihdr.top/$$$noproxy$$$1$$$./lib/wogg.json$$$XIAOMI",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://mihdr.top/$$$noproxy$$$1$$$./lib/wogg.json$$$XIAOMI"
     },
     {
       "key": "团长资源",
@@ -2064,8 +1615,7 @@
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
       "quickSearch": 1,
       "changeable": 1,
-      "timeout": 30,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "timeout": 30
     },
     {
       "key": "Panta",
@@ -2076,8 +1626,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 30,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.91panta.cn/$$$null$$$1",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.91panta.cn/$$$null$$$1"
     },
     {
       "key": "YunPan",
@@ -2085,8 +1634,7 @@
       "type": 3,
       "api": "csp_YunPan",
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$null$$$proxy$$$1",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$null$$$proxy$$$1"
     },
     {
       "key": "Wo4k",
@@ -2097,8 +1645,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.wo4k.com/$$$proxy$$$1$$$./wogg.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.wo4k.com/$$$proxy$$$1$$$./wogg.json"
     },
     {
       "key": "Xpanpan",
@@ -2109,8 +1656,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://xpanpan.site$$$null$$$1",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://xpanpan.site$$$null$$$1"
     },
     {
       "key": "TGYunPan",
@@ -2118,8 +1664,7 @@
       "type": 3,
       "api": "csp_TGYunPan",
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$http://144.126.217.226:8000/$$$hao115,Aliyundrive_Share_Channel,kuakeyun$$$noproxy$$$1",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$http://144.126.217.226:8000/$$$hao115,Aliyundrive_Share_Channel,kuakeyun$$$noproxy$$$1"
     },
     {
       "key": "YingSo",
@@ -2127,8 +1672,7 @@
       "type": 3,
       "api": "csp_YingSo",
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$1",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$1"
     },
     {
       "key": "盘友圈",
@@ -2136,8 +1680,7 @@
       "type": 3,
       "api": "csp_Panyq",
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json"
     },
     {
       "key": "88Pan",
@@ -2145,8 +1688,7 @@
       "type": 3,
       "api": "csp_EightEight",
       "timeout": 30,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://662688.xyz",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://662688.xyz"
     },
     {
       "key": "PikaSo",
@@ -2157,8 +1699,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 30,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.pikaso.top/$$$null",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.pikaso.top/$$$null"
     },
     {
       "key": "csp_HunHePan",
@@ -2170,8 +1711,7 @@
       "changeable": 1,
       "filterable": 0,
       "timeout": 60,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$null$$$1",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$null$$$1"
     },
     {
       "key": "秒搜",
@@ -2179,8 +1719,7 @@
       "type": 3,
       "api": "csp_MiaoSou",
       "timeout": 30,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json"
     },
     {
       "key": "Libvio",
@@ -2191,8 +1730,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 30,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.libvio.fun$$$null",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://www.libvio.fun$$$null"
     },
     {
       "key": "DaPanSo",
@@ -2203,8 +1741,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 30,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://dapanso.com$$$null",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://dapanso.com$$$null"
     },
     {
       "key": "Qianfan",
@@ -2215,8 +1752,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 30,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://pan.qianfan.app$$$null$$$QianFanID=",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json$$$https://pan.qianfan.app$$$null$$$QianFanID="
     },
     {
       "key": "YunSo",
@@ -2227,8 +1763,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 30,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json"
     },
     {
       "key": "YunPanOne",
@@ -2239,8 +1774,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 30,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json"
     },
     {
       "key": "盘搜",
@@ -2248,8 +1782,7 @@
       "type": 3,
       "api": "csp_PanSou",
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "timeout": 30,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "timeout": 30
     },
     {
       "key": "UP云搜",
@@ -2257,8 +1790,7 @@
       "type": 3,
       "api": "csp_UpYun",
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "timeout": 30,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "timeout": 30
     },
     {
       "key": "Funletu",
@@ -2269,8 +1801,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 30,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json"
     },
     {
       "key": "QuarkPanso",
@@ -2281,8 +1812,7 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 30,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json"
     },
     {
       "key": "drpy_js_量子资源",
@@ -2440,19 +1970,6 @@
       "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
-      "key": "UCsousou",
-      "name": "🌈优汐搜搜┃4K纯净",
-      "type": 3,
-      "api": "csp_UuSsGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": {
-        "Cloud-drive": "TVBox/Cloud-drive.txt",
-        "from": "4k|auto"
-      }
-    },
-    {
       "key": "csp_Zhaozy",
       "name": "磁力·网盘┃📀找资源(搜索)",
       "type": 3,
@@ -2460,8 +1977,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "ext": "{\"username\":\"fanty\",\"password\":\"qqq111\",\"searchurl\":\"https://zhaoziyuan1.cc/so?filename={wd}\"}",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "ext": "{\"username\":\"fanty\",\"password\":\"qqq111\",\"searchurl\":\"https://zhaoziyuan1.cc/so?filename={wd}\"}"
     },
     {
       "key": "csp_AliPS",
@@ -2537,8 +2053,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://www.seedhub.cc",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "ext": "https://www.seedhub.cc"
     },
     {
       "key": "csp_Czsapp",
@@ -2549,41 +2064,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://www.czys.top",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
-    },
-    {
-      "key": "抠搜",
-      "name": "🌶️抠抠┃搜搜",
-      "type": 3,
-      "api": "csp_KkSsGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt"
-      }
-    },
-    {
-      "key": "UC",
-      "name": "🌈优汐┃搜搜",
-      "type": 3,
-      "api": "csp_UuSsGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt"
-      }
-    },
-    {
-      "key": "YGP",
-      "name": "🚀叨观荐影┃预告片",
-      "type": 3,
-      "api": "csp_YGPGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
+      "ext": "https://www.czys.top"
     },
     {
       "key": "drpy_js_豆瓣",
@@ -2603,8 +2084,7 @@
       "indexs": 1,
       "searchable": 0,
       "changeable": 1,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/json_douban.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/json_douban.json"
     },
     {
       "key": "csp_Yisou",
@@ -2618,32 +2098,6 @@
       "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
-      "key": "MDrive",
-      "name": "🗂我的云盘┃配置",
-      "type": 3,
-      "api": "csp_MyDriveGuard",
-      "changeable": 0,
-      "indexs": 0,
-      "searchable": 1,
-      "style": {
-        "type": "oval"
-      },
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt"
-      }
-    },
-    {
-      "key": "push_agent",
-      "name": "🛴手机┃推送",
-      "type": 3,
-      "api": "csp_PushGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt"
-      }
-    },
-    {
       "key": "配置中心",
       "name": "工具┃配置 | 中心[jar]",
       "type": 3,
@@ -2654,8 +2108,7 @@
         "type": "rect",
         "ratio": 1.5
       },
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json"
     },
     {
       "key": "push_quark",
@@ -2664,8 +2117,7 @@
       "api": "csp_Quark",
       "changeable": 0,
       "ext": "http://127.0.0.1:9978/file/TV/quark.txt",
-      "timeout": 30,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+      "timeout": 30
     },
     {
       "key": "csp_LocalFile",
@@ -2675,8 +2127,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 0,
-      "type_flag": 0,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
+      "type_flag": 0
     }
   ],
   "lives": [],
