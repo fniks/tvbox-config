@@ -6,10 +6,12 @@
 
 ```
 https://tvbox-config-kyy5t3a4gd5.qoder.zone/tvbox.json        ← 首选（Qoder Sites，国内可达）
-http://192.168.112.138:8182/tvbox.json                        ← 局域网应急（电脑起服务，电视同路由器）
+https://tvbox-config-kyy5t3a4gd5.qoder.zone/tvbox-lite.json   ← 轻量版（无jar站，弱盒子防卡死）
 https://gh-proxy.com/https://raw.githubusercontent.com/fniks/tvbox-config/main/dist/tvbox.json
 https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json   ← 缓存约12h，purge.jsdelivr.net 可强刷
 ```
+
+- 用户要求：**不要使用局域网 URL 导入**（`scripts/serve.mjs` 仅留作应急，平时不启动）
 
 ## 产物结构
 
