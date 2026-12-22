@@ -1453,15 +1453,6 @@
       "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
-      "key": "cc",
-      "name": "影视┃请勿相信视频中广告",
-      "type": 3,
-      "api": "csp_XPathGuard",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0
-    },
-    {
       "key": "即看",
       "name": "🐻即看┃多线┃纯净",
       "type": 3,
@@ -1979,17 +1970,6 @@
       }
     },
     {
-      "key": "csp_AList",
-      "name": "AList┃网盘",
-      "type": "3",
-      "api": "csp_AList",
-      "searchable": "0",
-      "quickSearch": "0",
-      "filterable": "1",
-      "changeable": 0,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/json_alist.json"
-    },
-    {
       "key": "drpy_js_磁力熊搜索",
       "name": "磁力·网盘┃搜索 | 磁力熊[js]",
       "type": 3,
@@ -2260,18 +2240,6 @@
       "filterable": 1,
       "timeout": 30,
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
-    },
-    {
-      "key": "Gitcafe",
-      "name": "磁力·网盘┃阿里 | 纸条[jar]",
-      "type": 3,
-      "api": "csp_Gitcafe",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "timeout": 30,
       "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
