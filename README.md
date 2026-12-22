@@ -39,6 +39,8 @@ https://cdn.jsdelivr.net/gh/fniks/tvbox-config@main/dist/tvbox.json   ← 缓存
 
 - **镜像只套 raw.githubusercontent**：`cn()` 对 gh-proxy 前缀先剥再套，防止双前缀 404；**csp_ 开头的类名必须原样保留**——曾误给类名加 `https://` 前缀，导致 165 个 jar 站全灭（症状：只有 js/采集站能用）
 - **jar 与 csp 类匹配**：全局 jar 是饭太硬 fan.txt，只覆盖 fty/0821 上游的 csp 类；其余上游的 csp 站写入站点级 `jar` 字段回指各自 jar（新版内核支持，老内核忽略后可能报类不存在）。**上游 jar 域名死亡时（`DEAD_JAR_HOSTS`：摸鱼 .top/.com、home.jundie.top 等）自动剔除该类不在全局 jar 的站点**——摸鱼站（蓝光/无广系列）已因此整体移除，症状是"站点能点开但刷不出内容"
+- **ext 字段必须同样绝对化**：XYQ 系规则挂在 `ext`（如 `./XYQHiker/农民影视.json`），不处理会导致 XYQHiker/Bili 站整体刷不出内容；去重按 api+ext+jar 指纹，XYQHiker 靠 ext 区分不误删
+- **直播开关**：build.mjs 顶部 `INCLUDE_LIVES = false` 时不输出直播线路并剔除直播类站点（当前按用户要求关闭）
 - **py 规则站点一律剔除**：通用客户端无 Python 运行时
 - **客户端"Download already in progress" 卡死**：App 首次启动拉默认订阅（raw 域名不通）挂住下载线程，之后填什么地址都秒报"配置获取失败"。解法：强制停止 → 清除数据 → 重开再填
 - **电视端 timeout 但手机浏览器正常**：电视网络到该域名不通或老系统 TLS 握手失败，改用局域网 http:// 直连方案
