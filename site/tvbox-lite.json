@@ -211,7 +211,7 @@
       "name": "🐯虎牙┃直播",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/FTY/drpy2.min.js",
-      "ext": "./FTY/虎牙.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/FTY/%E8%99%8E%E7%89%99.js",
       "style": {
         "type": "rect",
         "ratio": 1.755
@@ -227,7 +227,7 @@
       "name": "🐟斗鱼┃直播",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/FTY/drpy2.min.js",
-      "ext": "./FTY/斗鱼直播.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/FTY/%E6%96%97%E9%B1%BC%E7%9B%B4%E6%92%AD.js",
       "style": {
         "type": "rect",
         "ratio": 1.755
@@ -280,17 +280,6 @@
       "name": "直播┃斗鱼[js]",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/%E6%96%97%E9%B1%BC%E7%9B%B4%E6%92%AD.js",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "changeable": 0
-    },
-    {
-      "key": "drpy_js_虎牙直播",
-      "name": "直播┃虎牙[js]",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/%E8%99%8E%E7%89%99%E7%9B%B4%E6%92%AD.js",
       "style": {
         "type": "rect",
         "ratio": 1.597

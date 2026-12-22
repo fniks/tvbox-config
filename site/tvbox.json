@@ -386,17 +386,6 @@
       "ext": "https://auete.com/"
     },
     {
-      "key": "贱贱",
-      "name": "🐭荐片┃P2P",
-      "type": 3,
-      "api": "csp_JPJGuard",
-      "timeout": 10,
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
       "key": "drpy_js_我的哔哩",
       "name": "弹幕┃我的哔哩[js]",
       "type": 3,
@@ -433,17 +422,6 @@
       "ext": "rfOX1voDIQhH8epBwtCFsub1+2maloq8lmJuL821WUsZJAZft2UtrrwhKK5Zxt1toWyFctBUmThhuDAjVuU="
     },
     {
-      "key": "Auete",
-      "name": "🏝奥特┃无广┃纯净",
-      "type": 3,
-      "api": "csp_AueteGuard",
-      "timeout": 15,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "https://auete.com/"
-    },
-    {
       "key": "csp_XYQHiker_影搜",
       "name": "影视┃📀影搜(XYQH)",
       "type": 3,
@@ -451,7 +429,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/影搜.json",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/XYQHiker/%E5%BD%B1%E6%90%9C.json",
       "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
@@ -525,7 +503,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/哔嘀影视.json",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/XYQHiker/%E5%93%94%E5%98%80%E5%BD%B1%E8%A7%86.json",
       "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
@@ -569,7 +547,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./biliext/Bili.json",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/biliext/Bili.json",
       "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
@@ -580,7 +558,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/农民影视.json",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/XYQHiker/%E5%86%9C%E6%B0%91%E5%BD%B1%E8%A7%86.json",
       "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
@@ -591,7 +569,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/七新影视.json",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/XYQHiker/%E4%B8%83%E6%96%B0%E5%BD%B1%E8%A7%86.json",
       "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
@@ -602,7 +580,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/可可影视.json",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/XYQHiker/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.json",
       "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
@@ -648,24 +626,6 @@
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/%E5%8E%BB%E7%9C%8B%E5%90%A7.js"
     },
     {
-      "key": "csp_Ysj",
-      "name": "💫异界┃动漫┃蓝光",
-      "type": 3,
-      "api": "csp_YsjGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "csp_Anime1",
-      "name": "📖日漫┃动漫┃蓝光",
-      "type": 3,
-      "api": "csp_Anime1Guard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
       "key": "爱刷",
       "name": "♻️爱刷┃短视",
       "type": 3,
@@ -687,7 +647,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "./biliext/Bili短剧.json",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/biliext/Bili%E7%9F%AD%E5%89%A7.json",
       "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
@@ -698,7 +658,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/爱你短剧.json",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/XYQHiker/%E7%88%B1%E4%BD%A0%E7%9F%AD%E5%89%A7.json",
       "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
@@ -709,7 +669,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/河马短剧.json",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/XYQHiker/%E6%B2%B3%E9%A9%AC%E7%9F%AD%E5%89%A7.json",
       "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
@@ -720,7 +680,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/短剧屋.json",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/XYQHiker/%E7%9F%AD%E5%89%A7%E5%B1%8B.json",
       "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
@@ -1027,7 +987,7 @@
       "quickSearch": "0",
       "filterable": "1",
       "changeable": 0,
-      "ext": "./json/alist.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/json/alist.json"
     },
     {
       "key": "UCsousou",
@@ -1083,7 +1043,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/玩偶哥哥.json",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/XYQHiker/%E7%8E%A9%E5%81%B6%E5%93%A5%E5%93%A5.json",
       "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
@@ -1094,7 +1054,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/云盘资源.json",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/XYQHiker/%E4%BA%91%E7%9B%98%E8%B5%84%E6%BA%90.json",
       "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
@@ -1163,7 +1123,7 @@
       "name": "🐯虎牙┃直播",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/FTY/drpy2.min.js",
-      "ext": "./FTY/虎牙.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/FTY/%E8%99%8E%E7%89%99.js",
       "style": {
         "type": "rect",
         "ratio": 1.755
@@ -1179,7 +1139,7 @@
       "name": "🐟斗鱼┃直播",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/FTY/drpy2.min.js",
-      "ext": "./FTY/斗鱼直播.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/FTY/%E6%96%97%E9%B1%BC%E7%9B%B4%E6%92%AD.js",
       "style": {
         "type": "rect",
         "ratio": 1.755
@@ -1232,17 +1192,6 @@
       "name": "直播┃斗鱼[js]",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/%E6%96%97%E9%B1%BC%E7%9B%B4%E6%92%AD.js",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "changeable": 0
-    },
-    {
-      "key": "drpy_js_虎牙直播",
-      "name": "直播┃虎牙[js]",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/%E8%99%8E%E7%89%99%E7%9B%B4%E6%92%AD.js",
       "style": {
         "type": "rect",
         "ratio": 1.597
@@ -1313,7 +1262,7 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "./XYQHiker/虎牙直播.json",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/XYQHiker/%E8%99%8E%E7%89%99%E7%9B%B4%E6%92%AD.json",
       "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jar/XYQ.jar;md5;705ba6e23c4384c37a11dd904727520b"
     },
     {
@@ -1343,15 +1292,6 @@
     {
       "key": "YGP",
       "name": "🚀叨观荐影┃预告片",
-      "type": 3,
-      "api": "csp_YGPGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
-    },
-    {
-      "key": "update",
-      "name": "🎬️摸鱼┃电影┃预告",
       "type": 3,
       "api": "csp_YGPGuard",
       "searchable": 0,

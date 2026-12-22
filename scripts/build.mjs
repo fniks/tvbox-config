@@ -77,6 +77,8 @@ const DROP_LIVE_NAME = /(体育|电台|广播|少儿|教育)/;
 const DEAD_JAR_HOSTS = ['我不是.摸鱼儿.top', '我不是.摸鱼儿.com', 'home.jundie.top', 'ghp.ci', 'agit.ai'];
 // 全局 fan jar 实际支持的 csp 类名（合并过程中累积，静态无法枚举 guard jar）
 const FAN_CLASSES = new Set();
+// 接口指纹去重：api+ext+jar 完全相同的站点只留第一个（XYQHiker 等类按 ext 区分，不会误删）
+const DUP_SEEN = new Set();
 
 // 国内移动网络对 raw.githubusercontent.com 普遍不通，运行时 URL 统一套单一镜像
 const GH_MIRROR = 'https://gh-proxy.com/';
@@ -128,8 +130,14 @@ for (const entry of UPSTREAMS.jsonSources) {
     }
     if (effJar) s.jar = cn(effJar); else delete s.jar;
     if (s.extras && typeof s.extras === 'string') s.extras = cn(absolutize(s.extras, base));
+    // XYQ 系规则挂在 ext 字段（./XYQHiker/xx.json），必须同样绝对化+套镜像，否则站点刷不出内容
+    if (s.ext && typeof s.ext === 'string') s.ext = cn(absolutize(s.ext, base));
     let name = s.name || s.key;
     if (out.siteNames.has(name)) name = `${name}·${s.key.slice(0, 8)}`;
+    const extKey = [s.ext, s.extras].map(v => typeof v === 'string' ? v : v ? JSON.stringify(v) : '').join('|');
+    const dupKey = `${s.api}|${extKey}|${s.jar || ''}`;
+    if (DUP_SEEN.has(dupKey)) { console.log(`⧉ ${(s.name || s.key).padEnd(20)} 接口与已有站重复 → 跳过`); continue; }
+    DUP_SEEN.add(dupKey);
     out.siteNames.add(name);
     s.name = name;
     if (/^csp_/.test(s.api) && !s.jar) FAN_CLASSES.add(s.api);
