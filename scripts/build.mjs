@@ -173,6 +173,9 @@ for (const l of UPSTREAMS.liveSources) {
   if (!out.lives.has(l.url.replace(/^https?:\/\//, ''))) out.lives.set(l.url.replace(/^https?:\/\//, ''), l);
 }
 
+// 直播总开关：false 时不输出直播线路，且剔除直播类站点（虎牙/斗鱼等）
+const INCLUDE_LIVES = false;
+
 const EPG = 'https://epg.112114.xyz/?ch={name}&date={date}';
 
 // ---- 站点分类 ----
@@ -202,9 +205,10 @@ const final = {
       s._cat = category(s);
       if (!s.name.includes('┃')) s.name = `${s._cat}┃${s.name}`;
     });
-    return out.sites.sort((a, b) => CAT_ORDER.indexOf(a._cat) - CAT_ORDER.indexOf(b._cat)).map(({ _cat, ...s }) => s);
+    const keep = INCLUDE_LIVES ? out.sites : out.sites.filter(s => s._cat !== '直播');
+    return keep.sort((a, b) => CAT_ORDER.indexOf(a._cat) - CAT_ORDER.indexOf(b._cat)).map(({ _cat, ...s }) => s);
   })(),
-  "lives": [...out.lives.values()].sort((a, b) => LIVE_RANK(a.name) - LIVE_RANK(b.name)).map(l => ({ epg: EPG, ...l, url: cn(l.url) })),
+  "lives": INCLUDE_LIVES ? [...out.lives.values()].sort((a, b) => LIVE_RANK(a.name) - LIVE_RANK(b.name)).map(l => ({ epg: EPG, ...l, url: cn(l.url) })) : [],
   "parses": out.parses.slice(0, 20),
   "flags": [...out.flags],
   "hosts": out.hosts,
