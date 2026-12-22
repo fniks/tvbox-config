@@ -251,38 +251,6 @@
       "changeable": 1
     },
     {
-      "key": "苹果",
-      "name": "🍎苹果┃不卡",
-      "type": 3,
-      "api": "csp_LiteAppleGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "白白",
-      "name": "🐟白白┃秒播",
-      "type": 3,
-      "api": "csp_SbaibaiGuard",
-      "timeout": 10,
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "神车",
-      "name": "🐻小熊┃秒播",
-      "type": 3,
-      "api": "csp_AppSKGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": "rfOX1voDIQhH8epBwtCFsq+8syyZ18T30GkibomjS1xHcE9fpWU7oKJ1cO9K0M5hrnOHZ9dKjiJz5HEyTr57RZHCqunfFT7jH/mEy+uqVyo="
-    },
-    {
       "key": "Lib",
       "name": "🌟立播┃秒播",
       "type": 3,
@@ -297,17 +265,6 @@
       }
     },
     {
-      "key": "zxzj",
-      "name": "🍊在线┃秒播",
-      "type": 3,
-      "api": "csp_ZxzjGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "https://www.zxzjhd.com/"
-    },
-    {
       "key": "溢彩",
       "name": "💡流光┃秒播",
       "type": 3,
@@ -317,17 +274,6 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "rfOb1uAWbkRHp7hdxprG9un3+T/f19e82TUvZMviAElDfhsS/jcju7U0fe1MnN1h63CTaYIPjmEw9C0qVsgBO8um85+eGlSkG/r2q6m0DA=="
-    },
-    {
-      "key": "低端",
-      "name": "⏮️低端┃外剧",
-      "type": 3,
-      "api": "csp_DdrkGuard",
-      "timeout": 10,
-      "playerType": "2",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
     },
     {
       "key": "萌米",
@@ -363,17 +309,6 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "uqGL1bNENExT9fFAy5mE5qU="
-    },
-    {
-      "key": "奥特",
-      "name": "🏝奥特┃多线",
-      "type": 3,
-      "api": "csp_AueteGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "https://auete.com/"
     },
     {
       "key": "drpy_js_我的哔哩",
@@ -534,16 +469,6 @@
       "api": "csp_TTian",
       "playerType": 1,
       "ext": "http://app.kzjtv.com$$$null$$$1",
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
-    },
-    {
-      "key": "NanGua",
-      "name": "影视┃弹幕 | 南瓜[jar]",
-      "type": 3,
-      "api": "csp_NanGua",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": "null$$$1",
       "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
@@ -819,17 +744,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
-      "timeout": 30,
-      "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
-    },
-    {
-      "key": "七夜",
-      "name": "影视┃阿里 | 七夜[jar]",
-      "type": 3,
-      "api": "csp_Dovx",
-      "searchable": 1,
-      "changeable": 0,
       "ext": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/lib_token.json",
       "timeout": 30,
       "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
@@ -1539,8 +1453,8 @@
       "jar": "https://tvbox-config-kyy5t3a4gd5.qoder.zone/jar_pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
-      "key": "fan",
-      "name": "影视┃导航www.饭太硬.com",
+      "key": "cc",
+      "name": "影视┃请勿相信视频中广告",
       "type": 3,
       "api": "csp_XPathGuard",
       "searchable": 1,
@@ -1725,16 +1639,6 @@
       "name": "🚌巴士┃动漫",
       "type": 3,
       "api": "csp_Dm84Guard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "Ysj",
-      "name": "🎀异界┃动漫",
-      "type": 3,
-      "api": "csp_YsjGuard",
       "timeout": 10,
       "searchable": 1,
       "quickSearch": 1,
@@ -1976,34 +1880,10 @@
       ]
     },
     {
-      "key": "haiwaikan",
-      "name": "海外看┃采集",
-      "type": 1,
-      "api": "https://haiwaikan.com/api.php/provide/vod",
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
       "key": "暴風",
       "name": "暴風┃采集",
       "type": 1,
       "api": "https://apibfzy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "索尼",
-      "name": "索尼┃采集",
-      "type": 1,
-      "api": "https://suonizy.com/api.php/provide/vod",
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "快帆",
-      "name": "快帆┃采集",
-      "type": 1,
-      "api": "https://api.kuaifan.tv/api.php/provide/vod",
       "searchable": 1,
       "changeable": 1
     },
@@ -2096,72 +1976,6 @@
       "changeable": 0,
       "ext": {
         "Cloud-drive": "tvfan/Cloud-drive.txt"
-      }
-    },
-    {
-      "key": "xzso",
-      "name": "👻盘它┃三盘",
-      "type": 3,
-      "api": "csp_XzsoGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt",
-        "from": "4k|auto"
-      }
-    },
-    {
-      "key": "米搜",
-      "name": "🦋米搜┃夸父",
-      "type": 3,
-      "api": "csp_MIPanSoGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt",
-        "from": "4k|auto"
-      }
-    },
-    {
-      "key": "夸搜",
-      "name": "😻夸搜┃夸父",
-      "type": 3,
-      "api": "csp_PanSearchGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": {
-        "pan": "quark",
-        "Cloud-drive": "tvfan/Cloud-drive.txt",
-        "from": "4k|auto"
-      }
-    },
-    {
-      "key": "Aliso",
-      "name": "🙀盘搜┃阿狸",
-      "type": 3,
-      "api": "csp_PanSearchGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt",
-        "from": "4k|auto"
-      }
-    },
-    {
-      "key": "YiSo",
-      "name": "😹易搜┃阿狸",
-      "type": 3,
-      "api": "csp_YiSoGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": {
-        "Cloud-drive": "tvfan/Cloud-drive.txt",
-        "from": "4k|auto"
       }
     },
     {
